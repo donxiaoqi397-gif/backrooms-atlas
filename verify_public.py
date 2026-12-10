@@ -55,7 +55,7 @@ with zipfile.ZipFile(archive) as z:
  names=z.namelist();assert '后室层级图鉴/index.html' in names
  assert len([name for name in names if '/levels/level-' in name and name.endswith('.html')])==len(data['levels'])
  assert not any('/archive/' in name for name in names)
- for file in ('dream.css','reader.js','translation.js','languages.js','level-names.js','levels/level-7.html','levels/level-652.html','community-coverage.json','atlas-data.js','atlas-search.js','collection.json','index.html'):
+ for file in ('pixel.css','assets/pixel/archive-hall.webp','assets/pixel/phosphor-grain.png','assets/pixel/archive-type.woff2','assets/pixel/Cubic-OFL.txt','dream.css','reader.js','translation.js','languages.js','level-names.js','levels/level-7.html','levels/level-652.html','community-coverage.json','atlas-data.js','atlas-search.js','collection.json','index.html'):
   assert z.read('后室层级图鉴/'+file)==(root/file).read_bytes(), ('Missing or stale',file)
  assert z.read('后室层级图鉴/site.css')==(root/'site.css').read_bytes(),'Archive contains stale stylesheet'
 print(f'PASS: {len(pages)} pages checked; relative links/anchors; static gallery markup; {len(hashes)} valid images; distinct images per Level; complete ZIP package.')

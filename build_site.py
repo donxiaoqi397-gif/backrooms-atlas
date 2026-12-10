@@ -218,7 +218,7 @@ def build_site(data):
  files+=list(directory.glob('level-*.html'))
  used_assets={ROOT/image['file'] for items in data['gallery'].values() for image in items}
  files+=sorted(used_assets)
- files += [ROOT/'assets/pixel'/name for name in ('0.png','9.png','16.png','37.png','94.png','188.png','tile.woff2','plan.png')]
+ files += [ROOT/'assets/pixel'/name for name in ('0.png','9.png','16.png','37.png','94.png','188.png','tile.woff2','plan.png','archive-hall.webp','archive-type.woff2','phosphor-grain.png','Cubic-OFL.txt')]
  with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
   for file in files:z.write(file,'后室层级图鉴/'+str(file.relative_to(ROOT)))
  print(f'Public site: {count} level pages; {data["meta"]["galleryPlacements"]} gallery placements; {data["meta"]["uniqueGalleryFiles"]} image files.\n{ROOT/"index.html"}\n{archive} ({archive.stat().st_size/1024/1024:.2f} MB)')

@@ -6,7 +6,7 @@ An illustrated atlas of 1,123 Backrooms entries. Browse by setting, look up a le
 
 [打开图鉴 · Browse the atlas](https://donxiaoqi397-gif.github.io/backrooms-atlas/)
 
-![图鉴中的像素池房](assets/pixel/37.png)
+![暗黄光线穿过三道尖拱，照亮尽头的一扇门](assets/pixel/archive-hall.webp)
 
 ## 从哪里读起
 
