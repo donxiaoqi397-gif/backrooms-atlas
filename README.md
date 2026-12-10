@@ -14,6 +14,10 @@ An illustrated atlas of 1,123 Backrooms entries. Browse by setting, look up a le
 - 想看池房，可以直接读白色瓷砖与温水构成的空间。[Level 37 · 崇高池房](https://donxiaoqi397-gif.github.io/backrooms-atlas/levels/level-37.html)
 - 已经知道编号，可以在目录里输入；也可以按空间类型、编号范围和来源社区筛选。[层级目录](https://donxiaoqi397-gif.github.io/backrooms-atlas/#levels)
 
+目录每页展示 24 个层级，在卡片上方或页底都能翻页。从目录点进档案，使用「返回目录」可回到原来的页码。[从第 2 页继续浏览](https://donxiaoqi397-gif.github.io/backrooms-atlas/?page=2#levels)
+
+阅读长条目时，桌面左侧会标出当前章节，手机上可点「本页章节」跳到感兴趣的段落。点标题旁的小图或画廊图片可放大查看。[试读 Level 24 · 月球](https://donxiaoqi397-gif.github.io/backrooms-atlas/?page=2#read-24)
+
 每个层级有独立地址、图像画廊和资料来源。右上角可选择语言。层级标题和每篇概述首段的四语译文随网站提供，部分长文在阅读时通过 Wikimedia MinT 联网翻译。
 
 ## 离线浏览
