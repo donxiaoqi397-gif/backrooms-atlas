@@ -1,0 +1,6019 @@
+{
+  "0": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": [
+          "安全",
+          "稳定",
+          "实体未经证实"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "1": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": [
+          "安全且稳定",
+          "存在异常资源"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "2": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "3": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "4": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "5": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "6": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "7": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "8": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {
+          "Exit": 4,
+          "Environment": 4,
+          "Entities": 4
+        }
+      }
+    ],
+    "revision": null
+  },
+  "9": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "10": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {
+          "Exit": 2,
+          "Environment": 1,
+          "Entities": 0
+        }
+      }
+    ],
+    "revision": null
+  },
+  "11": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": [
+          "安全",
+          "不稳定",
+          "少量实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "12": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "13": {
+    "ratings": [
+      {
+        "grade": "2e - Environmental",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "稳定",
+          "存在实体以外的危险"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "14": {
+    "ratings": [
+      {
+        "grade": "Paradise",
+        "metrics": {},
+        "traits": [
+          "美丽",
+          "宁静",
+          "完美"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "15": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "16": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {}
+      },
+      {
+        "grade": "unknown",
+        "metrics": {}
+      }
+    ],
+    "revision": null
+  },
+  "17": {
+    "ratings": [],
+    "revision": null
+  },
+  "18": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "19": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "metrics": {}
+      },
+      {
+        "grade": "0",
+        "metrics": {}
+      },
+      {
+        "grade": "0",
+        "metrics": {}
+      },
+      {
+        "grade": "2",
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "20": {
+    "ratings": [
+      {
+        "grade": "Class 4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "21": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "22": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "23": {
+    "ratings": [
+      {
+        "grade": "4?",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "植被蔓生",
+          "中等数量实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "24": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "25": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "26": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "不稳定",
+          "实体横行"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "27": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "28": {
+    "ratings": [
+      {
+        "grade": "2?",
+        "metrics": {},
+        "traits": [
+          "大体安全",
+          "较为稳定",
+          "实体极少"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "29": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {
+          "Exit": 4,
+          "Environment": 3,
+          "Entities": 5
+        }
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "30": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {}
+      },
+      {
+        "grade": "5",
+        "metrics": {}
+      },
+      {
+        "grade": "Aleph",
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "31": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": [
+          "无已知有害实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "32": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": [
+          "存在强大实体"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "33": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "34": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "35": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "36": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {
+          "Exit": 1,
+          "Environment": 2,
+          "Entities": 0
+        }
+      }
+    ],
+    "revision": null
+  },
+  "37": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": [
+          "安全",
+          "不稳定",
+          "无实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "38": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "39": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "40": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "41": {
+    "ratings": [
+      {
+        "grade": "environmental",
+        "metrics": {},
+        "traits": [
+          "不稳定",
+          "环境恶劣",
+          "少量实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "42": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "43": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "44": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "稳定",
+          "少量实体"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "45": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "46": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "47": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "48": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "49": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {
+          "Exit": 2,
+          "Environment": 4,
+          "Entities": 5
+        }
+      }
+    ],
+    "revision": null
+  },
+  "50": {
+    "ratings": [],
+    "revision": null
+  },
+  "51": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "52": {
+    "ratings": [],
+    "revision": null
+  },
+  "53": {
+    "ratings": [],
+    "revision": null
+  },
+  "54": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "55": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "56": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "metrics": {},
+        "traits": [
+          "不安全，实体已适应",
+          "不稳定",
+          "气候危险，实体数量中等"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "57": {
+    "ratings": [],
+    "revision": null
+  },
+  "58": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "59": {
+    "ratings": [],
+    "revision": null
+  },
+  "60": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "61": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {
+          "Resources": 0,
+          "Exit": 5,
+          "Environment": 0,
+          "Entities": 0
+        }
+      }
+    ],
+    "revision": null
+  },
+  "62": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "63": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "64": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "65": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "66": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "metrics": {},
+        "traits": [
+          "心理危害",
+          "环境变化",
+          "实体状况未定"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "67": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "68": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "69": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "70": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "71": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "72": {
+    "ratings": [],
+    "revision": null
+  },
+  "73": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "74": {
+    "ratings": [
+      {
+        "grade": "Ψ",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "不稳定",
+          "精神危害"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "75": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {
+          "Resources": 5,
+          "Exit": 0,
+          "Environment": 0,
+          "Entities": 0
+        }
+      }
+    ],
+    "revision": null
+  },
+  "76": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "77": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": [
+          "不安全",
+          "稳定",
+          "实体横行"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "78": {
+    "ratings": [
+      {
+        "grade": "2",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "79": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "metrics": {},
+        "traits": [
+          "时间不稳定",
+          "出口不固定",
+          "实体出现概率未知"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "80": {
+    "ratings": [],
+    "revision": null
+  },
+  "81": {
+    "ratings": [],
+    "revision": null
+  },
+  "82": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": [
+          "大量实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "83": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "84": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": [
+          "部分区域稳定宜居",
+          "中等数量实体"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "85": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {
+          "Resources": 2,
+          "Exit": 5,
+          "Environment": 2,
+          "Entities": 2
+        }
+      }
+    ],
+    "revision": null
+  },
+  "86": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "87": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "88": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "89": {
+    "ratings": [],
+    "revision": null
+  },
+  "90": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "91": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "92": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {},
+        "traits": [
+          "冲突持续",
+          "环境危害",
+          "大量实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "93": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "94": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": null
+  },
+  "95": {
+    "ratings": [],
+    "revision": null
+  },
+  "96": {
+    "ratings": [],
+    "revision": null
+  },
+  "97": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {}
+      },
+      {
+        "grade": "0",
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "98": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "99": {
+    "ratings": [
+      {
+        "grade": "Oasis",
+        "metrics": {},
+        "traits": [
+          "地形荒凉",
+          "有智慧生物",
+          "实体通常温和"
+        ]
+      }
+    ],
+    "revision": "原站标记为过时版本"
+  },
+  "100": {
+    "ratings": [],
+    "revision": null
+  },
+  "119": {
+    "ratings": [
+      {
+        "grade": "4",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "130": {
+    "ratings": [
+      {
+        "grade": "1",
+        "metrics": {
+          "Resources": 3,
+          "Exit": 0,
+          "Environment": 2,
+          "Entities": 1
+        }
+      }
+    ],
+    "revision": null
+  },
+  "188": {
+    "ratings": [
+      {
+        "grade": "5",
+        "metrics": {
+          "Exit": 5,
+          "Environment": 4,
+          "Entities": 5
+        }
+      }
+    ],
+    "revision": null
+  },
+  "233": {
+    "ratings": [],
+    "revision": null
+  },
+  "283": {
+    "ratings": [
+      {
+        "grade": "3",
+        "metrics": {},
+        "traits": []
+      }
+    ],
+    "revision": "原站标记为重写中"
+  },
+  "974": {
+    "ratings": [
+      {
+        "grade": "0",
+        "metrics": {},
+        "traits": [
+          "安全",
+          "稳定",
+          "无已知有害实体"
+        ]
+      }
+    ],
+    "revision": null
+  },
+  "999": {
+    "ratings": [],
+    "revision": null
+  },
+  "111": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "122": {
+    "ratings": [],
+    "revision": ""
+  },
+  "135": {
+    "ratings": [
+      {
+        "grade": "可变",
+        "traits": [
+          "性质神秘",
+          "资料有限",
+          "环境可能骤变"
+        ],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "370": {
+    "ratings": [
+      {
+        "grade": "1e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原页修订 25"
+  },
+  "389": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "178": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "185": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "187": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原页修订 29"
+  },
+  "199": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "221": {
+    "ratings": [
+      {
+        "grade": "欺骗性（Deceptive）",
+        "traits": [
+          "安全性不定",
+          "空间几何可变",
+          "实体难以预测"
+        ],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "228": {
+    "ratings": [],
+    "revision": ""
+  },
+  "101": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "102": {
+    "ratings": [],
+    "revision": ""
+  },
+  "103": {
+    "ratings": [],
+    "revision": ""
+  },
+  "104": {
+    "ratings": [
+      {
+        "grade": "4e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "105": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "106": {
+    "ratings": [],
+    "revision": ""
+  },
+  "107": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "108": {
+    "ratings": [],
+    "revision": ""
+  },
+  "109": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "110": {
+    "ratings": [
+      {
+        "grade": "Schwarzchild",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "112": {
+    "ratings": [
+      {
+        "grade": "A",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "113": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "114": {
+    "ratings": [
+      {
+        "grade": "Nostalgia…?",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "115": {
+    "ratings": [
+      {
+        "grade": "1e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "116": {
+    "ratings": [],
+    "revision": ""
+  },
+  "117": {
+    "ratings": [],
+    "revision": ""
+  },
+  "118": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "120": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "121": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "123": {
+    "ratings": [],
+    "revision": ""
+  },
+  "124": {
+    "ratings": [],
+    "revision": ""
+  },
+  "125": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "126": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "127": {
+    "ratings": [
+      {
+        "grade": "3e - Environmental",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "128": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "129": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "131": {
+    "ratings": [],
+    "revision": ""
+  },
+  "132": {
+    "ratings": [],
+    "revision": ""
+  },
+  "133": {
+    "ratings": [],
+    "revision": ""
+  },
+  "134": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "136": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "137": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "138": {
+    "ratings": [],
+    "revision": ""
+  },
+  "139": {
+    "ratings": [
+      {
+        "grade": "Nothing to Fear",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "140": {
+    "ratings": [],
+    "revision": ""
+  },
+  "141": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "142": {
+    "ratings": [
+      {
+        "grade": "Earth",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "144": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "145": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "146": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "147": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "148": {
+    "ratings": [
+      {
+        "grade": "5b",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "149": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "150": {
+    "ratings": [
+      {
+        "grade": "Class Ψ",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "151": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "152": {
+    "ratings": [],
+    "revision": ""
+  },
+  "153": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "154": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "155": {
+    "ratings": [],
+    "revision": ""
+  },
+  "156": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "157": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "158": {
+    "ratings": [
+      {
+        "grade": "CLASS WICKED",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "159": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "160": {
+    "ratings": [],
+    "revision": ""
+  },
+  "161": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "162": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "163": {
+    "ratings": [],
+    "revision": ""
+  },
+  "164": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "165": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "166": {
+    "ratings": [
+      {
+        "grade": "2e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "167": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "168": {
+    "ratings": [],
+    "revision": ""
+  },
+  "170": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "171": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "172": {
+    "ratings": [],
+    "revision": ""
+  },
+  "173": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "174": {
+    "ratings": [
+      {
+        "grade": "Delta",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "175": {
+    "ratings": [
+      {
+        "grade": "Class Deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "176": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "177": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "179": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "180": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "181": {
+    "ratings": [
+      {
+        "grade": "Integral",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "182": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "184": {
+    "ratings": [],
+    "revision": ""
+  },
+  "186": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "189": {
+    "ratings": [],
+    "revision": ""
+  },
+  "191": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "192": {
+    "ratings": [
+      {
+        "grade": "1e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "193": {
+    "ratings": [
+      {
+        "grade": "Class 0",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "194": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "195": {
+    "ratings": [
+      {
+        "grade": "omega",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "196": {
+    "ratings": [
+      {
+        "grade": "2e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "197": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "Zeta",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "Contested [non-human]",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "198": {
+    "ratings": [],
+    "revision": ""
+  },
+  "200": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "201": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "202": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "203": {
+    "ratings": [],
+    "revision": ""
+  },
+  "204": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "205": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "206": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "207": {
+    "ratings": [
+      {
+        "grade": "5e - Environmental",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "208": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "209": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "210": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "211": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "212": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "213": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "214": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "215": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "216": {
+    "ratings": [
+      {
+        "grade": "Educational",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "217": {
+    "ratings": [
+      {
+        "grade": "4E - Environmental",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "218": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "219": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "220": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "222": {
+    "ratings": [
+      {
+        "grade": "Educational",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "223": {
+    "ratings": [
+      {
+        "grade": "𝟤",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "224": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "226": {
+    "ratings": [],
+    "revision": ""
+  },
+  "227": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "229": {
+    "ratings": [
+      {
+        "grade": "3e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "230": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "231": {
+    "ratings": [
+      {
+        "grade": "Under Construction",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "232": {
+    "ratings": [
+      {
+        "grade": "Ψ",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "234": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "omega",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "235": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "236": {
+    "ratings": [
+      {
+        "grade": "Enigma",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "237": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "239": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "240": {
+    "ratings": [],
+    "revision": ""
+  },
+  "241": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "242": {
+    "ratings": [
+      {
+        "grade": "Deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "243": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "244": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "245": {
+    "ratings": [],
+    "revision": ""
+  },
+  "246": {
+    "ratings": [
+      {
+        "grade": "omega",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "247": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "248": {
+    "ratings": [],
+    "revision": ""
+  },
+  "249": {
+    "ratings": [],
+    "revision": ""
+  },
+  "250": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "251": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "252": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "253": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "254": {
+    "ratings": [],
+    "revision": ""
+  },
+  "255": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "256": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "257": {
+    "ratings": [
+      {
+        "grade": "Violet",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "258": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "259": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "260": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "261": {
+    "ratings": [
+      {
+        "grade": "Argos",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "262": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "263": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "264": {
+    "ratings": [
+      {
+        "grade": "Integral",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "265": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "266": {
+    "ratings": [
+      {
+        "grade": "3e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "267": {
+    "ratings": [],
+    "revision": ""
+  },
+  "268": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "269": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "270": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "274": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "275": {
+    "ratings": [
+      {
+        "grade": "amended",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "276": {
+    "ratings": [],
+    "revision": ""
+  },
+  "277": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "278": {
+    "ratings": [
+      {
+        "grade": "omega",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "279": {
+    "ratings": [
+      {
+        "grade": "Mirage",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "280": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "281": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "282": {
+    "ratings": [
+      {
+        "grade": "Expanding",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "284": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "285": {
+    "ratings": [],
+    "revision": ""
+  },
+  "287": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "288": {
+    "ratings": [],
+    "revision": ""
+  },
+  "289": {
+    "ratings": [],
+    "revision": ""
+  },
+  "290": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "291": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "294": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "295": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "298": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "299": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "300": {
+    "ratings": [],
+    "revision": ""
+  },
+  "301": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "302": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "303": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "304": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "305": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "307": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "308": {
+    "ratings": [
+      {
+        "grade": "1E",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "5E",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "309": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "310": {
+    "ratings": [
+      {
+        "grade": "Class deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "311": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "312": {
+    "ratings": [],
+    "revision": ""
+  },
+  "313": {
+    "ratings": [],
+    "revision": ""
+  },
+  "314": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "317": {
+    "ratings": [],
+    "revision": ""
+  },
+  "320": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "321": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "323": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "325": {
+    "ratings": [
+      {
+        "grade": "3e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "326": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "327": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "330": {
+    "ratings": [
+      {
+        "grade": "P",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "333": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "335": {
+    "ratings": [
+      {
+        "grade": "Wake Up.",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "337": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "340": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "343": {
+    "ratings": [],
+    "revision": ""
+  },
+  "345": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "350": {
+    "ratings": [],
+    "revision": ""
+  },
+  "352": {
+    "ratings": [],
+    "revision": ""
+  },
+  "353": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "356": {
+    "ratings": [],
+    "revision": ""
+  },
+  "357": {
+    "ratings": [],
+    "revision": ""
+  },
+  "360": {
+    "ratings": [
+      {
+        "grade": "Class Timebreak",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "363": {
+    "ratings": [],
+    "revision": ""
+  },
+  "365": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "368": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "369": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "371": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "373": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "374": {
+    "ratings": [
+      {
+        "grade": "Biohazard",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "375": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "380": {
+    "ratings": [
+      {
+        "grade": "2e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "381": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "386": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "387": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "388": {
+    "ratings": [
+      {
+        "grade": "Restricted",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "395": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "398": {
+    "ratings": [],
+    "revision": ""
+  },
+  "400": {
+    "ratings": [
+      {
+        "grade": "amended",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "401": {
+    "ratings": [],
+    "revision": ""
+  },
+  "402": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "403": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "404": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "405": {
+    "ratings": [],
+    "revision": ""
+  },
+  "406": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "407": {
+    "ratings": [],
+    "revision": ""
+  },
+  "408": {
+    "ratings": [],
+    "revision": ""
+  },
+  "410": {
+    "ratings": [],
+    "revision": ""
+  },
+  "412": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "414": {
+    "ratings": [
+      {
+        "grade": "Survival Difficulty:Class habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "415": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "420": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "421": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "422": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "427": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "429": {
+    "ratings": [],
+    "revision": ""
+  },
+  "434": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "436": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "440": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "442": {
+    "ratings": [
+      {
+        "grade": "T-1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "444": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "445": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "448": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "450": {
+    "ratings": [],
+    "revision": ""
+  },
+  "451": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "456": {
+    "ratings": [
+      {
+        "grade": "4G - Gravitational",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "463": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "466": {
+    "ratings": [],
+    "revision": ""
+  },
+  "469": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "470": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "471": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "474": {
+    "ratings": [
+      {
+        "grade": "1?",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "479": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "480": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "481": {
+    "ratings": [
+      {
+        "grade": "Fixer upper",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "482": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "483": {
+    "ratings": [],
+    "revision": ""
+  },
+  "484": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "485": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "486": {
+    "ratings": [
+      {
+        "grade": "peccatum",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "490": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "494": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "495": {
+    "ratings": [],
+    "revision": ""
+  },
+  "499": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "500": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "502": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "503": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "505": {
+    "ratings": [],
+    "revision": ""
+  },
+  "508": {
+    "ratings": [],
+    "revision": ""
+  },
+  "510": {
+    "ratings": [],
+    "revision": ""
+  },
+  "511": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "512": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "515": {
+    "ratings": [],
+    "revision": ""
+  },
+  "520": {
+    "ratings": [],
+    "revision": ""
+  },
+  "522": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "532": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "540": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "544": {
+    "ratings": [
+      {
+        "grade": "Survival Difficulty:Class 3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "550": {
+    "ratings": [],
+    "revision": ""
+  },
+  "554": {
+    "ratings": [
+      {
+        "grade": "Survival Difficulty:Class deadzone",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "Survival Difficulty:Class 1E",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "555": {
+    "ratings": [],
+    "revision": ""
+  },
+  "557": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "559": {
+    "ratings": [],
+    "revision": ""
+  },
+  "566": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "571": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "580": {
+    "ratings": [],
+    "revision": ""
+  },
+  "586": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "587": {
+    "ratings": [],
+    "revision": ""
+  },
+  "588": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "595": {
+    "ratings": [],
+    "revision": ""
+  },
+  "598": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "599": {
+    "ratings": [
+      {
+        "grade": "Astral",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "600": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "601": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "602": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "603": {
+    "ratings": [
+      {
+        "grade": "2e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "605": {
+    "ratings": [],
+    "revision": ""
+  },
+  "606": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "607": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "608": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "609": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "610": {
+    "ratings": [],
+    "revision": ""
+  },
+  "611": {
+    "ratings": [
+      {
+        "grade": "Hunting Grounds",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "612": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "613": {
+    "ratings": [],
+    "revision": ""
+  },
+  "614": {
+    "ratings": [],
+    "revision": ""
+  },
+  "621": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "626": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "628": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "635": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "638": {
+    "ratings": [
+      {
+        "grade": "Class Sheol",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "644": {
+    "ratings": [],
+    "revision": ""
+  },
+  "648": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "650": {
+    "ratings": [],
+    "revision": ""
+  },
+  "657": {
+    "ratings": [],
+    "revision": ""
+  },
+  "665": {
+    "ratings": [
+      {
+        "grade": "E",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "666": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "667": {
+    "ratings": [
+      {
+        "grade": "Ψ",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "668": {
+    "ratings": [],
+    "revision": ""
+  },
+  "669": {
+    "ratings": [],
+    "revision": ""
+  },
+  "676": {
+    "ratings": [],
+    "revision": ""
+  },
+  "677": {
+    "ratings": [],
+    "revision": ""
+  },
+  "678": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "682": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "683": {
+    "ratings": [],
+    "revision": ""
+  },
+  "684": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "688": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "695": {
+    "ratings": [],
+    "revision": ""
+  },
+  "696": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "698": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "699": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "700": {
+    "ratings": [],
+    "revision": ""
+  },
+  "701": {
+    "ratings": [],
+    "revision": ""
+  },
+  "705": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "707": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "708": {
+    "ratings": [],
+    "revision": ""
+  },
+  "710": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "711": {
+    "ratings": [
+      {
+        "grade": "4e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "712": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "713": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "715": {
+    "ratings": [
+      {
+        "grade": "Peace",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "718": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "721": {
+    "ratings": [
+      {
+        "grade": "amended",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "722": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "725": {
+    "ratings": [
+      {
+        "grade": "Mirage",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "726": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "729": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "730": {
+    "ratings": [],
+    "revision": ""
+  },
+  "731": {
+    "ratings": [
+      {
+        "grade": "Decommissioned",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "735": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "737": {
+    "ratings": [],
+    "revision": ""
+  },
+  "750": {
+    "ratings": [],
+    "revision": ""
+  },
+  "751": {
+    "ratings": [],
+    "revision": ""
+  },
+  "755": {
+    "ratings": [],
+    "revision": ""
+  },
+  "756": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "770": {
+    "ratings": [],
+    "revision": ""
+  },
+  "771": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "772": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "777": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "789": {
+    "ratings": [
+      {
+        "grade": "Psi",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "790": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "797": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "799": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "801": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "807": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "808": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "811": {
+    "ratings": [],
+    "revision": ""
+  },
+  "812": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "813": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "817": {
+    "ratings": [
+      {
+        "grade": "Let's rock!",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "822": {
+    "ratings": [],
+    "revision": ""
+  },
+  "825": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "826": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "827": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "828": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "831": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "834": {
+    "ratings": [
+      {
+        "grade": "Survival Difficulty:Class deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "841": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "848": {
+    "ratings": [],
+    "revision": ""
+  },
+  "850": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "852": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "853": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "854": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "859": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "864": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "876": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "878": {
+    "ratings": [],
+    "revision": ""
+  },
+  "888": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "890": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "899": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "900": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "901": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "902": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "903": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "904": {
+    "ratings": [
+      {
+        "grade": "Lambda",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "906": {
+    "ratings": [
+      {
+        "grade": "Blanche",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "910": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "911": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "912": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "913": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "915": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "916": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "919": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "920": {
+    "ratings": [
+      {
+        "grade": "Pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "922": {
+    "ratings": [],
+    "revision": ""
+  },
+  "923": {
+    "ratings": [],
+    "revision": ""
+  },
+  "924": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "925": {
+    "ratings": [
+      {
+        "grade": "cloud",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "926": {
+    "ratings": [],
+    "revision": ""
+  },
+  "930": {
+    "ratings": [],
+    "revision": ""
+  },
+  "935": {
+    "ratings": [],
+    "revision": ""
+  },
+  "939": {
+    "ratings": [],
+    "revision": ""
+  },
+  "940": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "943": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "944": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "945": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "948": {
+    "ratings": [],
+    "revision": ""
+  },
+  "950": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "956": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "957": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "964": {
+    "ratings": [],
+    "revision": ""
+  },
+  "965": {
+    "ratings": [],
+    "revision": ""
+  },
+  "966": {
+    "ratings": [],
+    "revision": ""
+  },
+  "967": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "977": {
+    "ratings": [],
+    "revision": ""
+  },
+  "979": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "980": {
+    "ratings": [],
+    "revision": ""
+  },
+  "986": {
+    "ratings": [
+      {
+        "grade": "Heaven",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "988": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "989": {
+    "ratings": [],
+    "revision": ""
+  },
+  "990": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "991": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "993": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "994": {
+    "ratings": [],
+    "revision": ""
+  },
+  "995": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "996": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "997": {
+    "ratings": [
+      {
+        "grade": "omega",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "998": {
+    "ratings": [
+      {
+        "grade": "Varied",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "0.1": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "0.2": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "0.3": {
+    "ratings": [],
+    "revision": "原站标记为过时版本。"
+  },
+  "0.5": {
+    "ratings": [],
+    "revision": ""
+  },
+  "0.7": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "manila-room": {
+    "ratings": [],
+    "revision": ""
+  },
+  "red-rooms": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-torment": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "1.1": {
+    "ratings": [
+      {
+        "grade": "Variable",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "1.2": {
+    "ratings": [],
+    "revision": ""
+  },
+  "1.3": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "1.5": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "base-alpha": {
+    "ratings": [],
+    "revision": ""
+  },
+  "traders-vault": {
+    "ratings": [],
+    "revision": ""
+  },
+  "2.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "office-space-el3a": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "3.5": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-office-market": {
+    "ratings": [],
+    "revision": ""
+  },
+  "5.1": {
+    "ratings": [
+      {
+        "grade": "Casino",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "5.2": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "5.3": {
+    "ratings": [],
+    "revision": ""
+  },
+  "5.5": {
+    "ratings": [
+      {
+        "grade": "Educational",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "6.1": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "6.2": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "6.3": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "6.31": {
+    "ratings": [
+      {
+        "grade": "habitable",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "7.6": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "7.7": {
+    "ratings": [
+      {
+        "grade": "5e‎‎‎ﾠ―ﾠ‎‎‎Environmental",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "7.8": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-hadal-zone": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "8.1": {
+    "ratings": [
+      {
+        "grade": "4",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "the-sanctum": {
+    "ratings": [
+      {
+        "grade": "Eleos",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "9.2": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "9.3": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "9.5": {
+    "ratings": [
+      {
+        "grade": "pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "9.9": {
+    "ratings": [
+      {
+        "grade": "Hunting Grounds",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "10.1": {
+    "ratings": [
+      {
+        "grade": "5e",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "10.2": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "level-11-1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "level-11-2": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "11.3": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "11.5": {
+    "ratings": [],
+    "revision": ""
+  },
+  "after-hours": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-headquarters": {
+    "ratings": [
+      {
+        "grade": "Argos",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "radio-backrooms-studio": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "15.1": {
+    "ratings": [
+      {
+        "grade": "Lambda",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "vultures-in-the-paper-oasis": {
+    "ratings": [],
+    "revision": ""
+  },
+  "36.1": {
+    "ratings": [
+      {
+        "grade": "Aleph",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "37.1": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "level-46-1": {
+    "ratings": [
+      {
+        "grade": "Mitis",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-profane-burial-site": {
+    "ratings": [
+      {
+        "grade": "Peccatum",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "level-48-1": {
+    "ratings": [
+      {
+        "grade": "Mitis",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "the-enclave": {
+    "ratings": [
+      {
+        "grade": "Mitis",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "49.1": {
+    "ratings": [
+      {
+        "grade": "Ψ",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "49.2": {
+    "ratings": [],
+    "revision": ""
+  },
+  "51.2": {
+    "ratings": [],
+    "revision": ""
+  },
+  "ad-astra": {
+    "ratings": [
+      {
+        "grade": "Astral",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "polden-point": {
+    "ratings": [
+      {
+        "grade": "Class Colony",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "94.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "97.5": {
+    "ratings": [],
+    "revision": ""
+  },
+  "184.1": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "204.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-open-mouth": {
+    "ratings": [],
+    "revision": ""
+  },
+  "356.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "405.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "410.1": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "422.1": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "484.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "level-522-1": {
+    "ratings": [
+      {
+        "grade": "Class Mitis",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "700.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-shrine": {
+    "ratings": [],
+    "revision": ""
+  },
+  "800.1": {
+    "ratings": [],
+    "revision": ""
+  },
+  "903.1": {
+    "ratings": [
+      {
+        "grade": "Convergence",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "909.0": {
+    "ratings": [
+      {
+        "grade": "5",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "974.1": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "998.2": {
+    "ratings": [],
+    "revision": ""
+  },
+  "agoraphobia": {
+    "ratings": [],
+    "revision": ""
+  },
+  "long-forgotten-exclamation": {
+    "ratings": [],
+    "revision": ""
+  },
+  "ataraxia": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-basement": {
+    "ratings": [],
+    "revision": ""
+  },
+  "blue-channel": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-broken": {
+    "ratings": [
+      {
+        "grade": "deadzone",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "catwalk": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-crypt-reality": {
+    "ratings": [
+      {
+        "grade": "Contested [non-human]",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "dark-academia": {
+    "ratings": [
+      {
+        "grade": "Ego",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "deaths-door": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-forgotten-forest": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-foundry": {
+    "ratings": [
+      {
+        "grade": "2",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-frontrooms": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-future": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-grave": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "greyrealm": {
+    "ratings": [],
+    "revision": ""
+  },
+  "heart-of-the-universe": {
+    "ratings": [],
+    "revision": ""
+  },
+  "tournesol": {
+    "ratings": [],
+    "revision": ""
+  },
+  "remords": {
+    "ratings": [],
+    "revision": ""
+  },
+  "home": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "hotel-virginia": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-hub": {
+    "ratings": [
+      {
+        "grade": "1",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "induced-fear": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "in-extremis": {
+    "ratings": [],
+    "revision": ""
+  },
+  "deleted-level-14": {
+    "ratings": [
+      {
+        "grade": "3",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "level-theta": {
+    "ratings": [],
+    "revision": ""
+  },
+  "limbus-st": {
+    "ratings": [],
+    "revision": ""
+  },
+  "lost-love": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "middlesorts": {
+    "ratings": [
+      {
+        "grade": "0",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "mind-palace": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": "原站标记为过时版本。"
+  },
+  "mirth-ending": {
+    "ratings": [],
+    "revision": ""
+  },
+  "monochrome": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-night-bus": {
+    "ratings": [],
+    "revision": ""
+  },
+  "october-31-2000": {
+    "ratings": [],
+    "revision": ""
+  },
+  "oneiroscape": {
+    "ratings": [],
+    "revision": ""
+  },
+  "our-moon": {
+    "ratings": [],
+    "revision": ""
+  },
+  "pa98": {
+    "ratings": [
+      {
+        "grade": "class 6 XD",
+        "traits": [],
+        "metrics": {}
+      },
+      {
+        "grade": "Pending",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-prenatal": {
+    "ratings": [],
+    "revision": ""
+  },
+  "phenomenon-20": {
+    "ratings": [],
+    "revision": ""
+  },
+  "serenity": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-serpents-void": {
+    "ratings": [],
+    "revision": ""
+  },
+  "starfinder-ending": {
+    "ratings": [],
+    "revision": ""
+  },
+  "the-shadow-spiral": {
+    "ratings": [],
+    "revision": ""
+  },
+  "th3-sh4dy-gr3y": {
+    "ratings": [
+      {
+        "grade": "unknown",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-travelling-market": {
+    "ratings": [
+      {
+        "grade": "Class Theta",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-virus": {
+    "ratings": [
+      {
+        "grade": "n/a",
+        "traits": [],
+        "metrics": {}
+      }
+    ],
+    "revision": ""
+  },
+  "the-world-factory": {
+    "ratings": [],
+    "revision": ""
+  }
+}

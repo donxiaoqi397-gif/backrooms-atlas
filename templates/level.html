@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><meta name="theme-color" content="#151b1a"><title>{{ENTRY_LABEL}} · {{NAME}} | 后室层级图鉴</title><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="../dream.css"><link rel="stylesheet" href="../pixel.css"></head>
+<body class="level-page" data-space="{{CATEGORY}}"><a class="skip" href="#overview">跳到层级介绍</a><header class="site-header"><a class="wordmark" href="../index.html" aria-label="后室图鉴首页"><i class="mark" aria-hidden="true"></i><span>后室图鉴</span></a><nav aria-label="主导航"><a class="catalogue-back" href="../index.html#levels">层级目录</a><a href="../index.html#about">关于图鉴</a>{{LANGUAGE_PICKER}}</nav></header>
+<main>
+  <section class="level-scene" aria-label="层级封面">
+    <div class="spread-title">
+      <div class="spread-code"><span>{{ENTRY_LABEL}}</span><a class="space-link" href="../index.html?cat={{CATEGORY}}#levels">{{CATEGORY_NAME}}</a>{{COMMUNITY_MARK}}</div>
+      <div class="spread-name" id="levelTitle"><h1>{{NAME}}</h1>{{ORIGINAL_TITLE_LINE}}</div>
+      <a class="read-entry" href="#overview">阅读档案 <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="level-hero">
+      <a class="gallery-open" href="{{HERO_FILE}}" data-image-index="0" aria-label="放大：{{HERO_CAPTION}}"><img src="{{HERO_FILE}}" alt="{{HERO_CAPTION}}" fetchpriority="high"><span class="image-expand">放大 ↗</span></a>
+      <div class="cover-strip" role="group" aria-label="选择封面图">{{THUMBNAILS}}</div>
+      <figcaption><span id="coverCredit" aria-live="polite">{{HERO_CAPTION}}</span><a href="#imageCredits">图像署名 ↓</a></figcaption>
+    </figure>
+  </section>
+<div class="article-layout"><article class="article-content"><details class="compact-chapters"><summary>本页章节</summary><nav aria-label="章节索引"><a href="#overview">层级概述</a>{{CHAPTER_LINKS}}<a href="#gallery">图片画廊</a><a href="#source">资料来源</a></nav></details>
+<section id="overview" class="dossier-overview"><h2>层级概述</h2>{{CLASSIFICATION}}{{OVERVIEW}}</section>
+
+{{CHAPTERS}}
+<section id="gallery"><div class="gallery-heading"><div><h2>图片画廊</h2></div><span>{{GALLERY_COUNT}} 张图片</span></div><div class="article-gallery">{{GALLERY}}</div></section><section id="features"><h2>空间特征</h2><div class="feature-tags">{{VISUAL}}</div><p class="fine-print">按设定与图像归纳。</p></section><section id="source" class="article-source"><h2>资料来源</h2><p>文本署名：{{SOURCE_CREDIT}}<br>原文结构核对：{{CHECKED_AT}}</p><details><summary>条目出处与文本许可</summary><p>{{COMMUNITY}} · {{ENTRY_LABEL}}。{{TEXT_EDITION}} {{LICENSE}}</p><div class="source-address">{{SOURCE}}</div>{{TRANSLATION_LINK}}{{SOURCE_DETAILS}}</details>{{OTHER_EDITIONS}}{{SOURCE_EXCERPT}}<details id="imageCredits" class="image-credit-details"><summary>图像署名与许可</summary>{{IMAGE_CREDITS}}</details></section></article><aside class="article-aside"><p class="aside-label">本页内容</p><nav aria-label="本页目录"><a href="#overview">层级概述</a>{{CHAPTER_LINKS}}<a href="#gallery">图片画廊</a><a href="#source">资料来源</a></nav><div class="aside-info"><span>收录版本</span><b>{{COMMUNITY}}</b><span>资料核对</span><b>{{CHECKED_AT}}</b></div><a class="catalogue-back text-link" href="../index.html#levels">返回层级目录</a></aside></div>
+{{FAMILY_NAV}}<nav class="adjacent-levels" aria-label="相邻收录条目">{{PREVIOUS}}{{NEXT}}</nav><section class="related-section section"><div class="section-heading"><div><h2>同类层级</h2></div><a href="../index.html?cat={{CATEGORY}}#levels">查看{{CATEGORY_NAME}}</a></div><div class="level-grid related-grid">{{RELATED}}</div><p class="fine-print">按空间类型推荐，不代表这些层级之间存在出入口。</p></section>
+</main><footer class="site-footer"><span>The Backrooms <i>Atlas</i></span><a href="#levelTitle">回到顶部 ↑</a></footer>
+<dialog class="image-viewer" id="imageViewer"><div class="viewer-bar"><span id="imageCounter"></span><div><button id="imagePrevious">上一张</button><button id="imageNext">下一张</button><button id="imageClose" aria-label="关闭大图">关闭</button></div></div><img id="viewerImage" alt=""><p id="viewerCaption"></p></dialog>
+<script id="pageData" type="application/json">{{PAGE_DATA}}</script><script src="../languages.js"></script><script src="../level-names.js"></script><script src="../translation.js"></script><script src="../level-page.js"></script>
+</body></html>

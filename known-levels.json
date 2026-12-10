@@ -1,0 +1,1510 @@
+[
+  {
+    "number": 0,
+    "name": "现实的门槛",
+    "category": "office",
+    "summary": "泛黄墙纸、潮湿地毯与荧光灯嗡鸣组成空旷迷宫。空间会改变，探索者还受到孤立效应影响，即便一同进入也难以相遇。",
+    "setting": [
+      "房间、走廊和楼梯随机连接，长期行走仍可能无法确定方向。",
+      "当前文本包含拱洞、柱阵、黑暗区域与布局变动等不同表现。"
+    ],
+    "hazards": [
+      "迷失、脱水与饥饿都是危险。",
+      "实体是否存在尚未确认，不能把“没有直接报告”理解为绝对安全。"
+    ],
+    "visual": [
+      "黄墙",
+      "吊顶",
+      "潮地毯",
+      "重复隔间"
+    ],
+    "note": "",
+    "title": "Threshold",
+    "source": "https://backrooms-wiki.wikidot.com/level-0",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 1,
+    "name": "宜居地带",
+    "category": "industrial",
+    "summary": "像地下停车场与废弃仓库混合而成的巨大空间。柱网、混凝土地面与管线延伸到远处，补给箱和灯光闪烁是这里的重要现象。",
+    "setting": [
+      "资源箱会出现；某些区域有人类聚居与活动。",
+      "空间表现并不总符合正常距离判断。"
+    ],
+    "hazards": [
+      "黑暗时段与实体活动会增加探索风险。"
+    ],
+    "visual": [
+      "混凝土",
+      "柱网",
+      "仓储",
+      "积水"
+    ],
+    "note": "",
+    "title": "Habitable Zone",
+    "source": "https://backrooms-wiki.wikidot.com/level-1",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 2,
+    "name": "废弃维修通道",
+    "category": "industrial",
+    "summary": "机器、管线和裸露线路挤满狭窄维修通道，照明分布不均。当前文本还记录了这里的历史变化与人类活动，并非只有单一的追逐走廊。",
+    "setting": [
+      "隧道常以特定角度转折，墙体多为老旧混凝土或砖石。",
+      "不同机器并不一定具有合理的协同用途。"
+    ],
+    "hazards": [
+      "实体与狭窄地形构成威胁。",
+      "部分区域的黑暗和设施状态会妨碍通行。"
+    ],
+    "visual": [
+      "管道",
+      "裸线",
+      "工业噪声",
+      "狭窄"
+    ],
+    "note": "",
+    "title": "Abandoned Utility Halls",
+    "source": "https://backrooms-wiki.wikidot.com/level-2",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 3,
+    "name": "电气站",
+    "category": "industrial",
+    "summary": "危险的旧电气设施，砖墙、铁栅、电箱和杂乱线路连接成庞大网络。资源具有吸引力，但环境与敌对实体使这里不适合轻率探索。",
+    "setting": [
+      "部分走廊极低极窄，电气设备持续发出噪声。",
+      "管道中流动着不明黑色液体。"
+    ],
+    "hazards": [
+      "存在高度危险的敌对实体。",
+      "电气设施、狭窄通路与封闭结构限制行动。"
+    ],
+    "visual": [
+      "砖墙",
+      "铁栅",
+      "电箱",
+      "低矮通道"
+    ],
+    "note": "",
+    "title": "Electrical Station",
+    "source": "https://backrooms-wiki.wikidot.com/level-3",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 4,
+    "name": "废弃办公室",
+    "category": "office",
+    "summary": "几乎没有家具的办公楼，空房间里散落饮水与补给设施。相较某些早期层级，这里有人类聚居，但窗户与局部实体仍需区别对待。",
+    "setting": [
+      "部分窗户被遮黑，未遮黑的窗户在当前版本中被视为陷阱。",
+      "页面记录了基地、群体与补给点。"
+    ],
+    "hazards": [
+      "不是绝对没有实体。",
+      "不能因为像正常办公楼就默认窗户可用。"
+    ],
+    "visual": [
+      "灰地毯",
+      "窗格",
+      "吊顶",
+      "饮水机"
+    ],
+    "note": "原页面标记为正在重写，细节可能继续变化。",
+    "title": "Abandoned Office",
+    "source": "https://backrooms-wiki.wikidot.com/level-4",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 5,
+    "name": "恐怖旅馆",
+    "category": "commercial",
+    "summary": "早二十世纪风格的无尽酒店，陈设反常地整洁。低声爵士、隔墙交谈和仿佛被注视的感觉，使维护良好的大厅也充满不安。",
+    "setting": [
+      "污迹会在短时间内消失，环境像在自行清洁。",
+      "主厅与锅炉房等区域在材料、用途和氛围上不同。"
+    ],
+    "hazards": [
+      "不同区域有不同危险，不能由主厅的整洁推断整层安全。"
+    ],
+    "visual": [
+      "深木饰面",
+      "红金壁纸",
+      "旧唱机",
+      "锅炉房"
+    ],
+    "note": "",
+    "title": "Terror Hotel",
+    "source": "https://backrooms-wiki.wikidot.com/level-5",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 6,
+    "name": "熄灯之后",
+    "category": "office",
+    "summary": "这里完全黑暗，带入的光源也无法正常照亮环境。探索主要依靠触觉，极端寂静与隔绝感会使人产生恐惧、偏执或幻听。",
+    "setting": [
+      "可触及的结构像延伸很远的冷硬走廊。",
+      "当前调查没有确认发现实体，但离开者仍然很少。"
+    ],
+    "hazards": [
+      "失去视野、迷失与心理压力本身就很危险。",
+      "未确认实体不等于没有危险。"
+    ],
+    "visual": [
+      "全黑",
+      "冷墙",
+      "寂静",
+      "感官剥夺"
+    ],
+    "note": "",
+    "title": "Lights Out",
+    "source": "https://backrooms-wiki.wikidot.com/level-6",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 7,
+    "name": "深海恐惧",
+    "category": "water",
+    "summary": "入口像普通房间，门外却是巨大而寒冷的室内海洋。海面上方存在混凝土顶面，入口房间与海洋区域的重力方向也不一致。",
+    "setting": [
+      "入口房间可作为相对可立足的位置。",
+      "海洋广阔且大部分缺乏充分探索记录。"
+    ],
+    "hazards": [
+      "寒冷、深水与水中实体构成主要威胁。"
+    ],
+    "visual": [
+      "室内海洋",
+      "门后巨物",
+      "暗水",
+      "混凝土顶面"
+    ],
+    "note": "",
+    "title": "Thalassophobia",
+    "source": "https://backrooms-wiki.wikidot.com/level-7",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 8,
+    "name": "洞穴系统",
+    "category": "nature",
+    "summary": "天然喀斯特洞穴组成寒冷黑暗的地下网络。通道可能收窄到只能爬行，地下水、恶劣空气与捕食者共同造成危险。",
+    "setting": [
+      "环境与人工办公建筑不同，主要是自然形态的岩洞。",
+      "部分洞穴空气停滞，存在缺氧或有害气体问题。"
+    ],
+    "hazards": [
+      "溺水、窒息、狭缝与敌对生物均可能致命。"
+    ],
+    "visual": [
+      "湿岩",
+      "狭缝",
+      "地下水",
+      "洞穴"
+    ],
+    "note": "",
+    "title": "Cave Systems",
+    "source": "https://backrooms-wiki.wikidot.com/level-8",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 9,
+    "name": "午夜郊区",
+    "category": "residential",
+    "summary": "无尽住宅区停留在午夜。屋内通常有家具，许多电器却无法工作；街道上的湿柏油、偶尔亮起的路灯和雾气构成不稳定的引导。",
+    "setting": [
+      "住宅大小与样式有差异，远处可能出现互相穿插的建筑。",
+      "街道与房屋内部的危险表现并不相同。"
+    ],
+    "hazards": [
+      "雾气与实体活动有关，街道尤其危险。"
+    ],
+    "visual": [
+      "黑窗",
+      "湿路面",
+      "住宅轮廓",
+      "雾"
+    ],
+    "note": "",
+    "title": "The Suburbs",
+    "source": "https://backrooms-wiki.wikidot.com/level-9",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 10,
+    "name": "丰收田野",
+    "category": "nature",
+    "summary": "麦田与大麦田向各个方向延伸，由树木和灌木分成地块。这里长久处于阴沉白昼，偶有细雨与雾，时间因此难以辨认。",
+    "setting": [
+      "散布着棚屋、谷仓、马厩与小片水域。",
+      "天气与日照缺乏正常的昼夜变化。"
+    ],
+    "hazards": [
+      "长途穿越与时间判断仍需留意；本摘要未将其视为绝对无风险环境。"
+    ],
+    "visual": [
+      "阴天麦田",
+      "谷仓",
+      "风",
+      "水塘"
+    ],
+    "note": "",
+    "title": "Bumper Crop",
+    "source": "https://backrooms-wiki.wikidot.com/level-10",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 11,
+    "name": "不眠之城",
+    "category": "residential",
+    "summary": "多种城市建筑组成的大都会，也是后室的重要活动枢纽。高楼、低密度住宅、公共设施与商业区域相互过渡，不是只有一种城市街景。",
+    "setting": [
+      "建筑密度会在街区之间逐渐变化。",
+      "原文记录了聚居、道路结构与多种进出联系。"
+    ],
+    "hazards": [
+      "城市功能与人类活动并不表示所有道路、建筑都安全。"
+    ],
+    "visual": [
+      "空都市",
+      "街区",
+      "运河",
+      "城市拼贴"
+    ],
+    "note": "",
+    "title": "The City That Never Sleeps",
+    "source": "https://backrooms-wiki.wikidot.com/level-11",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 12,
+    "name": "矩阵",
+    "category": "surreal",
+    "summary": "白色房间以一种特殊方式隐藏自身：记录它的照片、录像和相关信息可能变成白图、噪声或测试画面。探索日志显示，桌椅之外可能还有更广阔的白色空间。",
+    "setting": [
+      "早期可见环境是一张桌子、一把椅子和相邻的门。",
+      "记录与记忆都难以可靠保存这里的结构。"
+    ],
+    "hazards": [
+      "无法可靠记录和记住路径，使探索结果难以确认。"
+    ],
+    "visual": [
+      "白色房间",
+      "测试画面",
+      "空白",
+      "桌椅"
+    ],
+    "note": "普通描述与后续探索日志提供的信息不同，需连同附录阅读。",
+    "title": "Matrix",
+    "source": "https://backrooms-wiki.wikidot.com/level-12",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 13,
+    "name": "温水煮蛙",
+    "category": "residential",
+    "summary": "近似二十世纪公寓楼的巨构，拥有290层。走廊单调，房间雷同，设施工作状态不稳定；补给刷新往往只让生活停留在勉强够用的水平。",
+    "setting": [
+      "楼层在横向上可能无限延伸或循环，难以确认边界。",
+      "房间通常具备厨房、起居区、卧室和浴室。"
+    ],
+    "hazards": [
+      "当前文本将危险重点放在非实体因素，不能仅以有补给判断宜居。"
+    ],
+    "visual": [
+      "米白走廊",
+      "廉价公寓",
+      "重复房门",
+      "旧电梯"
+    ],
+    "note": "",
+    "title": "The Boiling Frogs",
+    "source": "https://backrooms-wiki.wikidot.com/level-13",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 15,
+    "name": "未来走廊",
+    "category": "industrial",
+    "summary": "未来风格的走廊连接着装有机器的房间，强化金属门与厚玻璃隔开内外。有些机器用途明确，有些完全不像现实中的设备。",
+    "setting": [
+      "机器尺度悬殊，声音大小却不一定与体积对应。",
+      "部分设备已经毁坏，局部通道没有照明。"
+    ],
+    "hazards": [
+      "机械故障与黑暗区域需要区别看待。",
+      "进出方式稀少，不能假设随时可以返回。"
+    ],
+    "visual": [
+      "金属门",
+      "厚玻璃",
+      "未来工厂",
+      "暗区"
+    ],
+    "note": "",
+    "title": "Futuristic Halls",
+    "source": "https://backrooms-wiki.wikidot.com/level-15",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 16,
+    "name": "改变的地貌",
+    "category": "nature",
+    "summary": "档案描述的是永久黎明、重力较低的雨林，低重力主要影响外来者。穿插其间的探索记录却出现与资料不一致的温度和地貌，叙述本身值得怀疑。",
+    "setting": [
+      "原说明将气温与环境写得稳定。",
+      "探险者随后报告寒冷与路线异常，形成资料矛盾。"
+    ],
+    "hazards": [
+      "长期低重力影响及不可靠环境信息均是限制。"
+    ],
+    "visual": [
+      "雨林",
+      "黎明",
+      "失重感",
+      "矛盾记录"
+    ],
+    "note": "含有不可靠档案与探索日志，不宜只取开头当作完整规则。",
+    "title": "Altered Topography",
+    "source": "https://backrooms-wiki.wikidot.com/level-16",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 17,
+    "name": "船舰舱道",
+    "category": "transit",
+    "summary": "当前文本以Plane #17称呼这个由旧式军舰舱道组成的空间。兵舱、厨房、通信和工程设施由隔舱门连接，不同隔间可能有各自的时间运行状态。",
+    "setting": [
+      "各段走廊结构相似，但卫生、维护状态和占用情况不同。",
+      "部分舱室存在人类或遗骸。"
+    ],
+    "hazards": [
+      "居民的认知状态与敌意不一。",
+      "独立时间表现使跨舱室探索更复杂。"
+    ],
+    "visual": [
+      "钢制舱门",
+      "舰船通道",
+      "铺位",
+      "旧通信设备"
+    ],
+    "note": "当前版本并非简单的空船照片设定，原文称呼也有Plane与Level之别。",
+    "title": "The Carrier",
+    "source": "https://backrooms-wiki.wikidot.com/level-17",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 18,
+    "name": "记忆",
+    "category": "entertainment",
+    "summary": "每个探索者看见的场所都可能不同，通常对应幼年时期的卧室、教室、幼儿园或游乐场。环境还能唤起遗忘的往事与强烈情绪。",
+    "setting": [
+      "低语可能涉及后悔、错误和过去经历。",
+      "这里有称为The Plush Dino的活动玩偶实体。"
+    ],
+    "hazards": [
+      "强烈记忆与情绪影响是核心体验。",
+      "部分探索者会产生依恋并选择留下。"
+    ],
+    "visual": [
+      "幼儿园",
+      "童年卧室",
+      "恐龙玩偶",
+      "私人记忆"
+    ],
+    "note": "",
+    "title": "Memories",
+    "source": "https://backrooms-wiki.wikidot.com/level-18",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 19,
+    "name": "阁楼地板",
+    "category": "residential",
+    "summary": "像阁楼或储藏间般的低矮木质空间，布满灰尘、蛛网、箱子与老家具。地板下的暖橙光带来熟悉感，记录者的幻听和叙述失常则逐渐破坏这种安慰。",
+    "setting": [
+      "天然照明缺席，存在来源不明的微光。",
+      "记录文本以混杂的个人口吻描述环境与精神变化。"
+    ],
+    "hazards": [
+      "灰尘、恶劣空气和心理影响都是限制。"
+    ],
+    "visual": [
+      "木地板",
+      "蛛网",
+      "暖橙光",
+      "尘封家具"
+    ],
+    "note": "文本刻意保留不稳定记录口吻，不把记录者判断全当客观事实。",
+    "title": "Attic Floorboards",
+    "source": "https://backrooms-wiki.wikidot.com/level-19",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 21,
+    "name": "编号门",
+    "category": "office",
+    "summary": "四条极长走廊在中央相交，两侧布满编号门。走廊会重排或封堵，门可能通往别的层级，也可能只让人出现在本层另一处。",
+    "setting": [
+      "中央有较小的开放区域，门是反复出现的稳定元素。",
+      "部分编号有原文记录的对应去向，其他门仍不可预测。"
+    ],
+    "hazards": [
+      "走廊实体和不可预测的传送都可能造成危险。"
+    ],
+    "visual": [
+      "门牌",
+      "长走廊",
+      "交叉口",
+      "错误导航"
+    ],
+    "note": "",
+    "title": "Numbered Doors",
+    "source": "https://backrooms-wiki.wikidot.com/level-21",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 22,
+    "name": "留下的废墟",
+    "category": "industrial",
+    "summary": "这里曾是资源丰富的多层停车场，并发展出Emstable自治聚居社会。当前设定围绕它的阶层、封闭政策、崩塌与残留展开，而不只是一个空停车楼。",
+    "setting": [
+      "不同楼层曾承担不同生产任务。",
+      "居民封闭入口的历史影响后续通行方式。"
+    ],
+    "hazards": [
+      "当前状况不能用昔日资源充足与低实体数量推断。"
+    ],
+    "visual": [
+      "停车场社会",
+      "残留物",
+      "楼层阶序",
+      "废墟"
+    ],
+    "note": "",
+    "title": "Ruins Left Behind",
+    "source": "https://backrooms-wiki.wikidot.com/level-22",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 24,
+    "name": "月球",
+    "category": "surreal",
+    "summary": "不是现实月球，而是巨大塑料太阳系模型中的月球表面。探索者仍经历常规重力，材料、天气和尺度却以异常方式组合。",
+    "setting": [
+      "原文描述聚合物材料与涂层组成的人造环境。",
+      "表面会出现异常雾雨与沙尘现象。"
+    ],
+    "hazards": [
+      "异常材料、天气和原生实体均可能造成威胁。"
+    ],
+    "visual": [
+      "塑料月面",
+      "人造宇宙",
+      "灰色涂层",
+      "巨大模型"
+    ],
+    "note": "",
+    "title": "The Moon",
+    "source": "https://backrooms-wiki.wikidot.com/level-24",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 25,
+    "name": "投币枢纽",
+    "category": "entertainment",
+    "summary": "大量旧街机占据回声很大的房间，多数已经损坏、被拆或停用。极少数仍能工作的机器可在投币和互动后将使用者送往特定层级。",
+    "setting": [
+      "环境有灰尘、暗红色高墙和较小的后台通道。",
+      "工作机器与目的地之间存在具体对应关系。"
+    ],
+    "hazards": [
+      "机器是否工作、会去往何处都需要核对，不能把所有街机当出口。"
+    ],
+    "visual": [
+      "旧街机",
+      "投币",
+      "灰尘",
+      "暗红墙"
+    ],
+    "note": "",
+    "title": "The Quarter Hub",
+    "source": "https://backrooms-wiki.wikidot.com/level-25",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 29,
+    "name": "海珀里安",
+    "category": "nature",
+    "summary": "海洋中的岛屿由山脉保护，内部发展出聚落、农田与文明。原文采用岛内居民的鲜明立场，外部海域和岛屿外围的危险与理想化家园形成对照。",
+    "setting": [
+      "岛屿被分为外部海域、外圈与内圈。",
+      "山地水源与农业支撑内部定居。"
+    ],
+    "hazards": [
+      "外围与海洋存在显著危险。",
+      "居民对家园的赞颂不等于中立安全评估。"
+    ],
+    "visual": [
+      "海岛文明",
+      "山脉屏障",
+      "农田",
+      "瞭望塔"
+    ],
+    "note": "",
+    "title": "Hyperian",
+    "source": "https://backrooms-wiki.wikidot.com/level-29",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 30,
+    "name": "现实之外的偏移",
+    "category": "surreal",
+    "summary": "平坦岛屿散布在巨大白昼天空盒中。名为Memory Lurker的实体会干预探索者的感知，让周遭以梦一般的方式呈现。",
+    "setting": [
+      "岛面覆盖薄草层，下方为石质结构。",
+      "原文强调记忆与感知改变，不宜全按客观地形理解。"
+    ],
+    "hazards": [
+      "接触相关实体可能导致失去对自身感知的控制。"
+    ],
+    "visual": [
+      "悬浮岛",
+      "天空盒",
+      "白昼",
+      "记忆改变"
+    ],
+    "note": "",
+    "title": "Shifted Beyond Reality",
+    "source": "https://backrooms-wiki.wikidot.com/level-30",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 31,
+    "name": "溜冰场",
+    "category": "entertainment",
+    "summary": "不断循环的溜冰场带着流行音乐、滑轮声、笑声与披萨气味。这里的无面灵大多扮演员工或顾客，使熟悉娱乐空间呈现另一种生活秩序。",
+    "setting": [
+      "滑行区、街机区和餐饮区相互关联。",
+      "DJ位置偶有温顺无面灵操作音乐。"
+    ],
+    "hazards": [
+      "实体行为需要按本层原文理解，不能推广到所有无面灵。"
+    ],
+    "visual": [
+      "霓虹溜冰场",
+      "木地板",
+      "披萨气味",
+      "旧流行乐"
+    ],
+    "note": "",
+    "title": "The Roller Rink",
+    "source": "https://backrooms-wiki.wikidot.com/level-31",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 33,
+    "name": "无尽商场",
+    "category": "commercial",
+    "summary": "空购物中心越深入越破败，逐渐出现漏水、霉菌、植物侵入与金属腐蚀。实体出现频率和心理压力也会随深入而增加。",
+    "setting": [
+      "店铺常缺货、空置或被卷闸门封住。",
+      "不同深入程度对应不同腐蚀表现。"
+    ],
+    "hazards": [
+      "迷失、结构恶化与实体威胁会叠加。"
+    ],
+    "visual": [
+      "空商场",
+      "卷闸门",
+      "霉菌",
+      "渐进废墟"
+    ],
+    "note": "",
+    "title": "The Infinite Mall",
+    "source": "https://backrooms-wiki.wikidot.com/level-33",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 34,
+    "name": "下水道系统",
+    "category": "industrial",
+    "summary": "狭窄且低矮的下水通道没有内部照明，交叉口、水域和井盖可能通向其他空间。污水、污染补给与实体让简单路线也难以安全穿越。",
+    "setting": [
+      "部分通道仅约四英尺高。",
+      "不同出口关联其他层级，具体路线以原文为准。"
+    ],
+    "hazards": [
+      "污染水源、实体与逼仄地形均有风险。"
+    ],
+    "visual": [
+      "低顶隧道",
+      "污水",
+      "井盖",
+      "手电光"
+    ],
+    "note": "",
+    "title": "Sewer System",
+    "source": "https://backrooms-wiki.wikidot.com/level-34",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 35,
+    "name": "空停车场",
+    "category": "transit",
+    "summary": "黑暗虚空包围着一座有限的六层停车楼。平时车辆稀少，但接近某些出口会使车群出现，进入不同车型也可能触发不同效果。",
+    "setting": [
+      "停车楼存在普通暖灯与较暗的绿蓝色灯光。",
+      "外围有边界，不是无限停车建筑。"
+    ],
+    "hazards": [
+      "车辆会发生攻击性异常，出口也不一定意味着安全离开。"
+    ],
+    "visual": [
+      "绿蓝灯",
+      "车位",
+      "有限楼层",
+      "虚空边界"
+    ],
+    "note": "",
+    "title": "An Empty Car Park",
+    "source": "https://backrooms-wiki.wikidot.com/level-35",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 36,
+    "name": "无时机场",
+    "category": "transit",
+    "summary": "巨大机场包含A至Z航站楼与无限编号的登机口，航班连接其他层级。它既是交通枢纽，也是一个让方向、目的地与等待变得陌生的空间。",
+    "setting": [
+      "机场内可找到多种典型机场设施。",
+      "当前文本以旅行指引方式组织登机和导航信息。"
+    ],
+    "hazards": [
+      "环境与交通方式仍有风险，不能把每个目的地视为安全。"
+    ],
+    "visual": [
+      "候机厅",
+      "登机口",
+      "指示牌",
+      "永恒等待"
+    ],
+    "note": "",
+    "title": "Timeless Airport",
+    "source": "https://backrooms-wiki.wikidot.com/level-36",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 37,
+    "name": "崇高池房",
+    "category": "water",
+    "summary": "白瓷砖房间与走廊浸在蓝绿色温水中，台阶、柱子和暗口以缺乏明确用途的方式连接。水面持续微动，声音也出现异常表现。",
+    "setting": [
+      "瓷砖过于整洁，某些水域缺少容易上岸的位置。",
+      "当前文本未记录其他流浪者或实体。"
+    ],
+    "hazards": [
+      "暗处、深水坑与缺少出口仍可能导致溺水；无实体不等于无危险。"
+    ],
+    "visual": [
+      "白砖",
+      "拱门",
+      "焦散",
+      "温水",
+      "暗角"
+    ],
+    "note": "",
+    "title": "Sublimity",
+    "source": "https://backrooms-wiki.wikidot.com/level-37",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 38,
+    "name": "折叠点",
+    "category": "surreal",
+    "summary": "多个既有层级的空间片段在此叠合，建筑和异常效果共同混合。室内与室外部分被重新拼接，某些区域继承了难以正常记录的性质。",
+    "setting": [
+      "当前文本将它与Level0至37的折叠联系起来。",
+      "并非只有材料混搭，原层级的一些异常也会共同出现。"
+    ],
+    "hazards": [
+      "多种异常可能叠加，常规路线与影像记录都难以信任。"
+    ],
+    "visual": [
+      "空间拼贴",
+      "房间折叠",
+      "混合材质",
+      "断裂边界"
+    ],
+    "note": "",
+    "title": "Fold Point",
+    "source": "https://backrooms-wiki.wikidot.com/level-38",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 39,
+    "name": "迷人森林",
+    "category": "nature",
+    "summary": "橡树林与弯曲土路永久停留在暮色。道路常形成无效循环，树木无法像普通植物那样移动或破坏，仿佛与整层结构融为一体。",
+    "setting": [
+      "天空缺少通常应出现的天体。",
+      "林地存在池塘、落叶与起伏地形。"
+    ],
+    "hazards": [
+      "循环路径、方向丧失和陡坡妨碍探索。"
+    ],
+    "visual": [
+      "黄昏森林",
+      "循环小径",
+      "落叶",
+      "静止树木"
+    ],
+    "note": "",
+    "title": "Enchanted Forest",
+    "source": "https://backrooms-wiki.wikidot.com/level-39",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 40,
+    "name": "摇滚轮滑披萨店",
+    "category": "entertainment",
+    "summary": "1980年代风格的娱乐餐饮空间，太空主题广告、星球图案地毯、街机与电视构成完整的商业包装。某些食品的效果远比广告语更可疑。",
+    "setting": [
+      "可见大量行星、星星和宇航员图案。",
+      "特殊酱料及其广告与角色认同异常有关。"
+    ],
+    "hazards": [
+      "特殊食品不应因为外观新鲜就被视为普通食物。"
+    ],
+    "visual": [
+      "荧光地毯",
+      "披萨店",
+      "太空吉祥物",
+      "复古广告"
+    ],
+    "note": "",
+    "title": "Roller Rockin' Pizza!",
+    "source": "https://backrooms-wiki.wikidot.com/level-40",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 43,
+    "name": "水世界",
+    "category": "water",
+    "summary": "废弃水族主题公园分成不同区域，损坏设施、垃圾与少有人声的环境并存。广播重复闭园和维修通知，偶有浓雾与船声出现。",
+    "setting": [
+      "户外区域白昼明亮，指示牌可能把人带向死路。",
+      "园区各区域并不具有相同环境与通行特点。"
+    ],
+    "hazards": [
+      "指示系统不可靠，不能由空旷或白昼判断整层风险。"
+    ],
+    "visual": [
+      "闭园广播",
+      "水族园区",
+      "废弃设施",
+      "雾"
+    ],
+    "note": "",
+    "title": "Water World",
+    "source": "https://backrooms-wiki.wikidot.com/level-43",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 44,
+    "name": "腐蚀卖场",
+    "category": "commercial",
+    "summary": "空置零售空间具有非线性布局，越远离进入位置越难返回。部分窗户展示现实世界的活动影像，却无法与另一侧建立沟通。",
+    "setting": [
+      "局部照明仍工作，电气声与环境空旷相伴。",
+      "窗口显示影像不代表窗口是通向现实的出口。"
+    ],
+    "hazards": [
+      "持续深入会使导航与回溯更困难。"
+    ],
+    "visual": [
+      "空卖场",
+      "现实窗口",
+      "非线性",
+      "电气余声"
+    ],
+    "note": "",
+    "title": "Corroding Retail Outlet",
+    "source": "https://backrooms-wiki.wikidot.com/level-44",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 45,
+    "name": "深渊公司",
+    "category": "surreal",
+    "summary": "多栋类似现实建筑的摩天楼悬浮在黑暗虚空中，各自具有局部重力。中心与外围建筑的电力、实体和使用状况也不相同。",
+    "setting": [
+      "建筑以中心高楼为参照作放射状分布。",
+      "抛出的普通物体与离开建筑的活物表现不同。"
+    ],
+    "hazards": [
+      "活物离开边缘可能持续坠入深渊，不能套用物品漂浮的规则。"
+    ],
+    "visual": [
+      "悬浮高楼",
+      "局部重力",
+      "黑色虚空",
+      "办公室"
+    ],
+    "note": "",
+    "title": "Abyss Inc.",
+    "source": "https://backrooms-wiki.wikidot.com/level-45",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 46,
+    "name": "阿拉伯沙漠",
+    "category": "nature",
+    "summary": "干燥沙漠在酷热白昼、严寒夜晚和较易行动的黎明之间变化，但并不遵循正常二十四小时周期。遗迹、绿洲与沙暴构成重要环境节点。",
+    "setting": [
+      "遗迹具有特殊的温度保护作用。",
+      "状态变化的持续时间并不固定。"
+    ],
+    "hazards": [
+      "极端温度、沙暴与其中活动的实体都很危险。"
+    ],
+    "visual": [
+      "沙丘",
+      "古老遗迹",
+      "绿洲",
+      "状态突变"
+    ],
+    "note": "",
+    "title": "Arabian Desert",
+    "source": "https://backrooms-wiki.wikidot.com/level-46",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 48,
+    "name": "日落海岸",
+    "category": "nature",
+    "summary": "热带海岸永远停留在日落，海边散布现代住宅、酒店与森林。资源与可居住设施较丰富，使这里形成与许多恶劣层级不同的停留条件。",
+    "setting": [
+      "没有正常日夜循环。",
+      "海岸建筑通常有现代家具与设施。"
+    ],
+    "hazards": [
+      "不同地带的环境仍需分别核对，宜居描述并非全局无风险保证。"
+    ],
+    "visual": [
+      "橙色夕阳",
+      "空度假酒店",
+      "温海",
+      "热带森林"
+    ],
+    "note": "",
+    "title": "The Sunset Beach",
+    "source": "https://backrooms-wiki.wikidot.com/level-48",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 51,
+    "name": "被遗忘的城市",
+    "category": "surreal",
+    "summary": "地下洞穴内保存着不属于任何单一古文明的城市遗迹。进入者先面对变化的大理石迷宫，而技术设备在本层失效，无法依靠照片或录音可靠留存。",
+    "setting": [
+      "迷宫、城市与神庙构成主要区域。",
+      "建筑混合多种文化元素，带有独特整体风格。"
+    ],
+    "hazards": [
+      "设备失效、迷宫变化与部分区域的实体妨碍探索。"
+    ],
+    "visual": [
+      "地下古城",
+      "大理石",
+      "藤蔓",
+      "失效科技"
+    ],
+    "note": "",
+    "title": "The Forgotten City",
+    "source": "https://backrooms-wiki.wikidot.com/level-51",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 53,
+    "name": "独自一人",
+    "category": "residential",
+    "summary": "一个人的住宅在异常事件后看似仍然完整，但前门重新通向屋内，窗外的正常世界也无法成为真正出口。故事以被困者不断尝试联系外界的记录展开。",
+    "setting": [
+      "卧室、厨房和地下室仍保留熟悉布局。",
+      "家不再作为通向外界的安全边界。"
+    ],
+    "hazards": [
+      "长期隔绝与无法离开的循环是核心困境。"
+    ],
+    "visual": [
+      "家庭循环",
+      "前门",
+      "圣诞装饰",
+      "独白"
+    ],
+    "note": "叙事以个人求助记录展开，而非中立的完整勘测。",
+    "title": "Alone",
+    "source": "https://backrooms-wiki.wikidot.com/level-53",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 54,
+    "name": "螺旋楼梯间",
+    "category": "residential",
+    "summary": "向下延伸的木质楼梯被发霉、剥落的浅蓝墙面包围。门可能通向走廊、别的层级，或楼梯的其他部分，深处还有与海洋声音有关的异常。",
+    "setting": [
+      "空气潮湿，有腐木与灰尘气味。",
+      "楼梯和关联走廊存在相似装饰。"
+    ],
+    "hazards": [
+      "腐烂台阶、潮湿环境和不稳定路线都会限制通行。"
+    ],
+    "visual": [
+      "浅蓝墙",
+      "螺旋楼梯",
+      "腐木",
+      "滴水"
+    ],
+    "note": "",
+    "title": "Stairwell Of Spirals",
+    "source": "https://backrooms-wiki.wikidot.com/level-54",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 55,
+    "name": "歇脚餐馆",
+    "category": "commercial",
+    "summary": "无尽的旧式餐馆房间通过走廊相连，入口会落在被称为安全房的位置。这里有普通食物与饮水，却并不适合把暂歇变成长久定居。",
+    "setting": [
+      "各房间常有柜台、厨房和成排座位。",
+      "环境磨损、灰尘厚重，声音异常安静。"
+    ],
+    "hazards": [
+      "安全房之外的环境与空间变化仍需核对。",
+      "暂时安全不等于可持续居住。"
+    ],
+    "visual": [
+      "旧餐馆",
+      "砖墙",
+      "柜台",
+      "无声午后"
+    ],
+    "note": "",
+    "title": "Pit Stop",
+    "source": "https://backrooms-wiki.wikidot.com/level-55",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 56,
+    "name": "冻伤",
+    "category": "nature",
+    "summary": "光穿过平滑蓝冰照亮洞穴，湿岩地面向深处延伸。越接近核心越难生存，而热源受到异常限制，不能依赖常规加热方式解决问题。",
+    "setting": [
+      "冰层内可见多种液态元素。",
+      "部分冰体接触效果与普通冰不同。"
+    ],
+    "hazards": [
+      "极端寒冷、危险液体与冰体接触可能造成严重伤害。"
+    ],
+    "visual": [
+      "蓝冰",
+      "透光洞穴",
+      "冻雾",
+      "岩地"
+    ],
+    "note": "",
+    "title": "Frostbite",
+    "source": "https://backrooms-wiki.wikidot.com/level-56",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 57,
+    "name": "日间艺术画廊",
+    "category": "entertainment",
+    "summary": "登记处、不断变化的展厅与温暖画室构成当前页面的白昼区域。墙面、画作和季节装饰会更新，画廊中的画家实体也会与访客交流。",
+    "setting": [
+      "画室有油漆与木头气味，还有假窗与生活物件。",
+      "画家在白昼部分被描述为友好、健谈。"
+    ],
+    "hazards": [
+      "此摘要不把白昼区域的表现推广为所有关联版本的规则。"
+    ],
+    "visual": [
+      "温暖画室",
+      "变化展品",
+      "假窗",
+      "蓝帐篷"
+    ],
+    "note": "原页当前展示日间部分，相关叙述需按区域和版本区分。",
+    "title": "Diurnal Art Gallery",
+    "source": "https://backrooms-wiki.wikidot.com/level-57",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 58,
+    "name": "水上奇境",
+    "category": "water",
+    "summary": "无尽室内水上乐园包括乐园、走廊、咖啡区和储藏室。主区域的滑道褪色、支架生锈，池底干涸脏污，窗外则是强烈的白色空无。",
+    "setting": [
+      "塑料地景与蓝色人造植被装饰着池边。",
+      "不同区域的实体与资源表现不同。"
+    ],
+    "hazards": [
+      "老化设施存在物理危险，走廊等区域还存在实体。"
+    ],
+    "visual": [
+      "干泳池",
+      "旧滑梯",
+      "塑料景观",
+      "白窗"
+    ],
+    "note": "",
+    "title": "Water Wonder",
+    "source": "https://backrooms-wiki.wikidot.com/level-58",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 62,
+    "name": "丛林后院",
+    "category": "nature",
+    "summary": "破败房屋的后院被砖墙围住，墙壁仿佛会在接近时变高。角落一个足以容人的洞口却连接广阔丛林，小小日常场景由此扩展成未知生态。",
+    "setting": [
+      "院内有维护良好的狗屋。",
+      "设定通过探险者通信记录逐步展开。"
+    ],
+    "hazards": [
+      "围墙限制离开，丛林与通信中断增加探索难度。"
+    ],
+    "visual": [
+      "后院",
+      "砖墙洞",
+      "狗屋",
+      "过度生长"
+    ],
+    "note": "",
+    "title": "Jungle Backyard",
+    "source": "https://backrooms-wiki.wikidot.com/level-62",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 63,
+    "name": "宁静",
+    "category": "surreal",
+    "summary": "木桥、平台、梯子与栏杆无由地悬浮在天空虚空中。路径网络密集却缺少常规终点，远处巨大藤蔓状结构持续形成并拆解图案。",
+    "setting": [
+      "环境虽有太阳移动，却持续呈现白昼。",
+      "路径与远处藤蔓之间有难以跨越的距离。"
+    ],
+    "hazards": [
+      "必须按本层异常规则理解虚空，不能用现实地理推断路线。"
+    ],
+    "visual": [
+      "空中木桥",
+      "云海",
+      "虚空",
+      "巨大藤蔓"
+    ],
+    "note": "",
+    "title": "Tranquility",
+    "source": "https://backrooms-wiki.wikidot.com/level-63",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 74,
+    "name": "舞台恐惧",
+    "category": "entertainment",
+    "summary": "剧院观众像是探索者认识的人，台上的模糊人物以动作表演梦境般的片段。走向旁侧走廊的人又常被自己的选择逐步带回观众区。",
+    "setting": [
+      "舞台下有保温层与暗门结构。",
+      "海报可能描绘其他层级，也可能描绘尚不熟悉的地方。"
+    ],
+    "hazards": [
+      "熟悉人物与舞台信息不应直接当成真实记忆或可靠指引。"
+    ],
+    "visual": [
+      "熟人观众",
+      "白面具",
+      "红门",
+      "梦的戏剧"
+    ],
+    "note": "",
+    "title": "Stage Fright",
+    "source": "https://backrooms-wiki.wikidot.com/level-74",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 78,
+    "name": "空间站",
+    "category": "transit",
+    "summary": "像国际空间站的结构向未知距离延伸，失重环境里大多数设备没有电。气闸、生活区与水培走廊严重失修，植物以异常方式侵蚀站体材料。",
+    "setting": [
+      "按钮、屏幕和控制装置几乎覆盖墙面。",
+      "部分墙面贴着类似Level0的墙纸。"
+    ],
+    "hazards": [
+      "失修设施、漂浮杂物和部分区域的实体均有威胁。"
+    ],
+    "visual": [
+      "失重",
+      "气闸",
+      "断电屏幕",
+      "侵蚀植物"
+    ],
+    "note": "",
+    "title": "Space Station",
+    "source": "https://backrooms-wiki.wikidot.com/level-78",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 82,
+    "name": "自动化交易",
+    "category": "commercial",
+    "summary": "无尽室内市场由密集摊位与高玻璃顶构成，旧式市场建筑混入现代灯具、卷闸和收银设备。这里有严格的营业安排，也有自己的贸易历史。",
+    "setting": [
+      "石质地面有起伏，室内路线通过台阶和坡道连接。",
+      "摊位嵌入建筑，不只是临时摆设。"
+    ],
+    "hazards": [
+      "营业状态、交易规则与历史变化都应连同原文阅读。"
+    ],
+    "visual": [
+      "玻璃顶",
+      "室内市场",
+      "密集摊位",
+      "卷闸"
+    ],
+    "note": "",
+    "title": "Self-Automated Trade",
+    "source": "https://backrooms-wiki.wikidot.com/level-82",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 84,
+    "name": "变化树篱迷宫",
+    "category": "nature",
+    "summary": "高树篱、薄雾与无效路线组成迷宫，途中却会出现模仿住宅客厅、卧室和厨房的小空间。开阔的公园区域与狭窄路径形成强烈对照。",
+    "setting": [
+      "部分家具古旧或摆放异常。",
+      "攀上树篱会遭遇强烈恐惧阻碍。"
+    ],
+    "hazards": [
+      "安全区域也存在规则例外，不能视作任何实体都无法进入。"
+    ],
+    "visual": [
+      "树篱",
+      "户外客厅",
+      "薄雾",
+      "公园孤岛"
+    ],
+    "note": "",
+    "title": "The Shifting Hedge Maze",
+    "source": "https://backrooms-wiki.wikidot.com/level-84",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 90,
+    "name": "新装修住宅",
+    "category": "residential",
+    "summary": "原文用热情推销房屋的口吻，宣称这里已从危险迷宫翻修成可居住住宅。旧日恶名、设施承诺与挽留语气之间的张力，是本层最鲜明的叙事。",
+    "setting": [
+      "描述包括两层房屋、阁楼与后院。",
+      "售房者强调灭除旧日鼠患和改善居住条件。"
+    ],
+    "hazards": [
+      "推销者的承诺不是独立验证过的安全结论。"
+    ],
+    "visual": [
+      "售房广告",
+      "翻新房屋",
+      "阁楼",
+      "旧橡树"
+    ],
+    "note": "以带立场的推销叙述为主，不能把所有承诺当作中立规则。",
+    "title": "Newly Renovated Home",
+    "source": "https://backrooms-wiki.wikidot.com/level-90",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 92,
+    "name": "辐射避难所",
+    "category": "industrial",
+    "summary": "不同年代的防空洞与核掩体通过曲折隧道相连。钢门、通信设备和过时计算机占据地下空间，其中一些设备内部包含不符合正常空间规律的组件。",
+    "setting": [
+      "隧道宽度与长度差异很大。",
+      "部分厚门需要找到对应钥匙或空白卡片。"
+    ],
+    "hazards": [
+      "长期探险、环境因素与实体活动均有风险。"
+    ],
+    "visual": [
+      "厚钢门",
+      "旧计算机",
+      "混凝土",
+      "地下掩体"
+    ],
+    "note": "",
+    "title": "Fallout Shelter",
+    "source": "https://backrooms-wiki.wikidot.com/level-92",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 93,
+    "name": "顶峰",
+    "category": "nature",
+    "summary": "似乎看不到山脚的雪山近似珠峰，但地质与冰川行为存在异常。敌对实体也难以存活，并不能使这里成为安全区域：环境本身就足以致命。",
+    "setting": [
+      "冰川可扩张、收缩、攀升或吞并地貌。",
+      "山体结构与天气需按本层异常理解。"
+    ],
+    "hazards": [
+      "极端环境、雪崩与不稳定地形是主要危险。"
+    ],
+    "visual": [
+      "雪山",
+      "冰川",
+      "无底高度",
+      "冻结遗骸"
+    ],
+    "note": "",
+    "title": "The Summit",
+    "source": "https://backrooms-wiki.wikidot.com/level-93",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 94,
+    "name": "运动",
+    "category": "residential",
+    "summary": "草丘、小屋、水塔与悬浮城堡具有模型或定格动画般的人工质感。白天的小镇显得平静，入夜后音乐停止，危险表现也随之改变。",
+    "setting": [
+      "住宅、汽车和广播带有旧时代风格。",
+      "草丘中偶尔出现孤立家具或房间片段。"
+    ],
+    "hazards": [
+      "夜间出现的敌对实体是重要威胁。",
+      "明亮外表并不保证持续安全。"
+    ],
+    "visual": [
+      "玩具小镇",
+      "草丘",
+      "水塔",
+      "定格动画"
+    ],
+    "note": "",
+    "title": "Motion",
+    "source": "https://backrooms-wiki.wikidot.com/level-94",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 97,
+    "name": "灯塔",
+    "category": "nature",
+    "summary": "永夜浓雾中的小岛散落墓碑，中央白色灯塔缓慢转动光束。被灯光扫到的物体会遭毁坏，离岸的静止帆船与岛上形成不同的停留条件。",
+    "setting": [
+      "夜空无星，有固定可见的月牙。",
+      "岛上存在被称为ghouls的人形实体。"
+    ],
+    "hazards": [
+      "灯塔光束与岛上实体构成直接威胁。"
+    ],
+    "visual": [
+      "月牙",
+      "浓雾",
+      "墓碑",
+      "旋转光束"
+    ],
+    "note": "",
+    "title": "Lighthouse",
+    "source": "https://backrooms-wiki.wikidot.com/level-97",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 98,
+    "name": "市区餐馆",
+    "category": "commercial",
+    "summary": "砖路街段不断重复，探索者也能看到同步行动的自己。唯一亮着的餐馆散发早餐气味，坐下后可能出现熟人般的模糊身影。",
+    "setting": [
+      "厨房的做饭声会在接近时消失。",
+      "靠近某些身影会使灯光闪断，而身影随之消失。"
+    ],
+    "hazards": [
+      "感官与熟人形象都不等于可靠信息，循环也难以导航。"
+    ],
+    "visual": [
+      "循环街道",
+      "黄色招牌",
+      "模糊熟人",
+      "空厨房"
+    ],
+    "note": "",
+    "title": "Downtown Diner",
+    "source": "https://backrooms-wiki.wikidot.com/level-98",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 119,
+    "name": "普通水上乐园？",
+    "category": "water",
+    "summary": "废弃乐园中的无数滑道具有不同异常效果，还可能突然消失或互相穿插。彩色游乐设施在这里更像不可预测的空间装置，而非正常娱乐项目。",
+    "setting": [
+      "外观未必生锈，内部却可能锈蚀。",
+      "不同颜色和类型的滑道在原文中有具体效果记录。"
+    ],
+    "hazards": [
+      "消失、重叠、困陷和积水都可能造成严重危险。"
+    ],
+    "visual": [
+      "彩色管道",
+      "空间故障",
+      "滑道迷宫",
+      "空水乐园"
+    ],
+    "note": "",
+    "title": "Average Waterpark..?",
+    "source": "https://backrooms-wiki.wikidot.com/level-119",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 130,
+    "name": "威尔本医院",
+    "category": "commercial",
+    "summary": "近乎无尽的医院包含病房、候诊区、走廊与施工区域。进入者独自在病床醒来，换上病号服与识别手环，身上还可能连接医疗设备。",
+    "setting": [
+      "建筑多为晚二十世纪至早二十一世纪医院风格。",
+      "没有患者报告在这里遇到其他普通人类。"
+    ],
+    "hazards": [
+      "不能把医疗设施和无菌外观当成安全保证，具体异常需回看原文。"
+    ],
+    "visual": [
+      "医院走廊",
+      "病床",
+      "病号服",
+      "翻修区"
+    ],
+    "note": "",
+    "title": "Wellborn Hospital",
+    "source": "https://backrooms-wiki.wikidot.com/level-130",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 188,
+    "name": "窗之庭院",
+    "category": "commercial",
+    "summary": "白色混凝土墙与整齐窗格包围着不规则室内中庭。温湿度高度固定，沉重寂静与窗后的存在，让看似普通的建筑内院变得不可亲近。",
+    "setting": [
+      "空间规模有限，并非无尽白色城市。",
+      "页面通过失踪探险队的日志逐步展开信息。"
+    ],
+    "hazards": [
+      "当前页面明确将其列为高风险环境。"
+    ],
+    "visual": [
+      "白色高墙",
+      "重复窗格",
+      "封闭中庭",
+      "窗后身影"
+    ],
+    "note": "",
+    "title": "The Courtyard of Windows",
+    "source": "https://backrooms-wiki.wikidot.com/level-188",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 233,
+    "name": "温水酒店",
+    "category": "water",
+    "summary": "酒店房间、走廊与员工区域组成巨大空间，装饰可能互相混合。咖啡区甚至也有温水池，却没有正常的食物供应，安静停留与生存需求因此冲突。",
+    "setting": [
+      "池水约为27摄氏度，另有按摩池。",
+      "文本部分采用喜欢游泳的记录者口吻。"
+    ],
+    "hazards": [
+      "缺少食物使长期停留受限。"
+    ],
+    "visual": [
+      "酒店泳池",
+      "温水",
+      "混合装修",
+      "无人餐厅"
+    ],
+    "note": "",
+    "title": "The Lukewarm Hotel",
+    "source": "https://backrooms-wiki.wikidot.com/level-233",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 283,
+    "name": "游乐城",
+    "category": "entertainment",
+    "summary": "多种室内游乐设施拼成巨构：狭小管道、软包通道、高大城堡与不知深浅的球池。休息区和设施区各有不同空间特点与实体行为。",
+    "setting": [
+      "儿童尺度的通路与成人探索视角形成不合身的感觉。",
+      "原文区分管道、球池、休息区等多个部分。"
+    ],
+    "hazards": [
+      "深球池、狭窄设施和不同实体都是危险来源。"
+    ],
+    "visual": [
+      "软包",
+      "网架",
+      "塑料管道",
+      "巨型球池"
+    ],
+    "note": "",
+    "title": "PlayLand",
+    "source": "https://backrooms-wiki.wikidot.com/level-283",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 974,
+    "name": "凯蒂之家",
+    "category": "residential",
+    "summary": "粉色住宅没有正常通往室外的门，窗外只是带装饰风格的画作。居住其中的Kitty高大、漆黑且没有面孔，却通常没有表现出敌意。",
+    "setting": [
+      "房屋细节会随探索者出现微妙变化。",
+      "可爱物件与进入、离开规则有关。"
+    ],
+    "hazards": [
+      "攻击Kitty或破坏房屋会引发不利变化。",
+      "不要将友善表现推广为没有条件的保护。"
+    ],
+    "visual": [
+      "粉色住宅",
+      "假窗景",
+      "可爱物件",
+      "黑色长影"
+    ],
+    "note": "",
+    "title": "Kitty's House",
+    "source": "https://backrooms-wiki.wikidot.com/level-974",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "number": 999,
+    "name": "灰色悬浮岛",
+    "category": "surreal",
+    "summary": "热带岛屿悬浮在星空般的虚空里，环境和进入其中的物体被去色。海岸沙粒与岩石越过边界后会悬停，森林也呈现异常静止。",
+    "setting": [
+      "气候较凉，与热带外观不相符。",
+      "返回方式与特定通道有关，不是统一的通关出口。"
+    ],
+    "hazards": [
+      "不要把最高编号或岛屿外观当作可以返回现实的证明。"
+    ],
+    "visual": [
+      "灰度海岛",
+      "悬浮沙石",
+      "星空虚空",
+      "静止森林"
+    ],
+    "note": "",
+    "title": "Untitled",
+    "source": "https://backrooms-wiki.wikidot.com/level-999",
+    "checkedAt": "2026-12-09"
+  }
+]

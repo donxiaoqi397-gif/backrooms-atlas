@@ -1,0 +1,1427 @@
+{
+  "0": [
+    {
+      "id": "level-0-1",
+      "file": "assets/gallery/level-0-1.webp",
+      "caption": "原页图注：[The first known photo of Level 0 and the Backrooms]",
+      "author": "Bob Mazza",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://archive.org/details/backrooms-photos/807OREGON/DSC00161.jpg",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-0/OGLevel0.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-0",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-0-2",
+      "file": "assets/gallery/level-0-2.webp",
+      "caption": "原页图注：[Arch Variation]",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-0",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-0/2",
+      "page": "https://backrooms-wiki.wikidot.com/level-0",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。原页许可块与此图文件名无法可靠对应，未将其他图片的许可套用于本图。"
+    },
+    {
+      "id": "level-0-3",
+      "file": "assets/gallery/level-0-3.webp",
+      "caption": "原页图注：[Pillar Variation]",
+      "author": "Alfarex",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://backrooms-wiki.wikidot.com/local--files/level-0/3",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-0/3",
+      "page": "https://backrooms-wiki.wikidot.com/level-0",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "1": [
+    {
+      "id": "level-1-1",
+      "file": "assets/gallery/level-1-1.webp",
+      "caption": "原页图注：Example of a landmark that can be used for navigation.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-1",
+      "imageUrl": "https://images.unsplash.com/photo-1417816491410-d61e1546e539?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "page": "https://backrooms-wiki.wikidot.com/level-1",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-1-2",
+      "file": "assets/gallery/level-1-2.webp",
+      "caption": "Level 1 原页配图",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-1",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-1/artistlivesinme.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-1",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-1-3",
+      "file": "assets/gallery/level-1-3.webp",
+      "caption": "原页图注：Note the presence of a painting oddly placed on the floor, right before the doors leading to the halls. Like crates, they have a tendency to disappear when not looked at.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-1",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-1/artistdiesinme.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-1",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "2": [
+    {
+      "id": "level-2-1",
+      "file": "assets/gallery/level-2-1.webp",
+      "caption": "原页图注：A modern-day image of Level 2, taken by the late Overseer-C. Whilst primary source Macchina imagery predates this image, this one is one of the most well known.",
+      "author": "taberandrew",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/andrewbain/2492251667/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-2/2first.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-2",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-2-2",
+      "file": "assets/gallery/level-2-2.webp",
+      "caption": "原页图注：A thin corridor of Level 2, made even thinner by the heavy industrial piping on the rightmost side of the image.",
+      "author": "Alan Light",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/57202181@N05/5910079194",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-2/2piping.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-2",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-2-3",
+      "file": "assets/gallery/level-2-3.webp",
+      "caption": "原页图注：A disorganised row of fluorescent lights, believed to have been displaced by either entity or human intervention.",
+      "author": "OiMax",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/72396314@N00/4122159142",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-2/2fluorescent.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-2",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "3": [
+    {
+      "id": "level-3-1",
+      "file": "assets/gallery/level-3-1.webp",
+      "caption": "原页图注：The M.E.G.'s first captured photo of Level 3, taken by Overseer B during the first expedition of the level by Team Overseer.",
+      "author": "Steve Mays",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/95854051@N00/8646339773",
+      "imageUrl": "https://natedagreat563.wdfiles.com/local--files/storage-unit-4/Level3FirstPhoto",
+      "page": "https://backrooms-wiki.wikidot.com/level-3",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-3-2",
+      "file": "assets/gallery/level-3-2.webp",
+      "caption": "原页图注：An example of one of the smaller, harder to navigate hallways in Level 3. This specific hallway is only about 5 feet tall and 14 inches wide.",
+      "author": "Graeme Maclean",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/gee01/7443575786/in/photostream/",
+      "imageUrl": "https://natedagreat563.wdfiles.com/local--files/storage-unit-4/Level3Thin",
+      "page": "https://backrooms-wiki.wikidot.com/level-3",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-3-3",
+      "file": "assets/gallery/level-3-3.webp",
+      "caption": "原页图注：Pictured is an example of a set of bars that does not contain a gate and is impossible to pass.",
+      "author": "Steve Mays",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/smays/8647436428/in/album-72157610401354301/",
+      "imageUrl": "https://natedagreat563.wdfiles.com/local--files/storage-unit-4/Level3SecondPhoto",
+      "page": "https://backrooms-wiki.wikidot.com/level-3",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "4": [
+    {
+      "id": "level-4-1",
+      "file": "assets/gallery/level-4-1.webp",
+      "caption": "原页图注：A photograph of some of the windows within Level 4.",
+      "author": "Ged Carrol（原页署名）",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/renaissancechambara/6141729818",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-4/Level-4-new",
+      "page": "https://backrooms-wiki.wikidot.com/level-4",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "5": [
+    {
+      "id": "level-5-1",
+      "file": "assets/gallery/level-5-1.webp",
+      "caption": "原页图注：A photo of the Main Hall.",
+      "author": "Steam Pipe Trunk Distribution Venue",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/waffleboy/26724474934",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-5/Level-5-1-cc.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-5",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-5-2",
+      "file": "assets/gallery/level-5-2.webp",
+      "caption": "原页图注：A photo of the Boiler Room.",
+      "author": "Les Chatfield",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/elsie/2231779792/in/album-72157603822265602/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-5/Level-5-2-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-5",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-5-3",
+      "file": "assets/gallery/level-5-3.webp",
+      "caption": "原页图注：Another photo of the Boiler Room.",
+      "author": "Joshua Crauswell",
+      "license": "CC-BY-SA-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/halrom/7059402395",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-5/Level-5-3-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-5",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "6": [
+    {
+      "id": "level-6-1",
+      "file": "assets/gallery/level-6-1.webp",
+      "caption": "原页图注：An attempt at a hand-drawn map, seemingly documented from memory. The creator's whereabouts are unknown.",
+      "author": "Bart0nius",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wdfiles.com/local--files/level-6/level6map.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-6/level6map.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-6",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "7": [
+    {
+      "id": "level-7-1",
+      "file": "assets/gallery/level-7-1.webp",
+      "caption": "原页图注：A brightened photo of Level 7's entrance room.",
+      "author": "State Farm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/statefarm/13249780695",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-7/level-7-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-7",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "8": [
+    {
+      "id": "level-8-1",
+      "file": "assets/gallery/level-8-1.webp",
+      "caption": "原页图注：A dark cave greets wanderers surfacing from the waters.",
+      "author": "scott1436",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://kai4c.wikidot.com/local--files/level-8/Level-8-cc.png",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-8/Level-8-cc.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-8",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-8-2",
+      "file": "assets/gallery/level-8-2.webp",
+      "caption": "原页图注：A rough map of Level 8's cave networks, as seen from \"above\".",
+      "author": "Created by Kai4C with Gozzys.com legacy cave generator and edited in Microsoft Powerpoint.",
+      "license": "Released under CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://kai4c.wikidot.com/local--files/level-8/MAP.png",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-8/MAP.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-8",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-8-3",
+      "file": "assets/gallery/level-8-3.webp",
+      "caption": "原页图注：A phreatic tube. Note the cavern's elliptical \"eye shape\".",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/?ref=openverse",
+      "source": "https://kai4c.wikidot.com/local--files/level-8/Phreatic_tube.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-8/Phreatic_tube.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-8",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "9": [
+    {
+      "id": "level-9-1",
+      "file": "assets/gallery/level-9-1.webp",
+      "caption": "原页图注：The Empty Roads of Level 9.",
+      "author": "surtr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/29297680@N00/9170712963",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-9/Level-9-1-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-9",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-9-2",
+      "file": "assets/gallery/level-9-2.webp",
+      "caption": "原页图注：A picture of a House in Level 9.",
+      "author": "Martin Cathrae",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/suckamc/4237281/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-9/Level-9-2-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-9",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "10": [
+    {
+      "id": "level-10-1",
+      "file": "assets/gallery/level-10-1.webp",
+      "caption": "原页图注：An image of Level 10.",
+      "author": "oatsy40",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/oatsy40/48423262346/",
+      "imageUrl": "https://scutoidbox.wikidot.com/local--files/level-10/Level%2010.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-10",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-10-2",
+      "file": "assets/gallery/level-10-2.webp",
+      "caption": "原页图注：A lake in Level 10.",
+      "author": "Ken Lund",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/kenlund/2580254069/",
+      "imageUrl": "https://scutoidbox.wikidot.com/local--files/level-10/Level%2010%20-%20Lake.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-10",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-10-3",
+      "file": "assets/gallery/level-10-3.webp",
+      "caption": "原页图注：A barn on Level 10.",
+      "author": "Tony Lewis",
+      "license": "CC-BY-SA-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.geograph.org.uk/photo/1225408",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-10/Level%2010%20-%20Farm%20Barn.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-10",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "11": [
+    {
+      "id": "level-11-1",
+      "file": "assets/gallery/level-11-1.webp",
+      "caption": "原页图注：Level 11 upon being found by the M.E.G., the 36th substantial group to 'discover' it in recent history.",
+      "author": "Downtowngal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Wilshire_Boulevard_at_Hope_Street,_downtown_Los_Angeles,_California.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-11/11iconic.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-11",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-11-2",
+      "file": "assets/gallery/level-11-2.webp",
+      "caption": "原页图注：A block in Level 11 placed midway between a high and low-density area.",
+      "author": "Daviddje",
+      "license": "CC BY 2.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "source": "https://www.flickr.com/photos/48783556@N08/4557161255",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-11/11transition.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-11",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-11-3",
+      "file": "assets/gallery/level-11-3.webp",
+      "caption": "原页图注：A strip mall in one of Level 11's low density areas.",
+      "author": "Numinosity by Gary J Wood",
+      "license": "CC BY-SA 2.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "source": "https://www.flickr.com/photos/37663331@N00/5304609936",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-11/11lowdensity.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-11",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "12": [
+    {
+      "id": "level-12-1",
+      "file": "assets/gallery/level-12-1.webp",
+      "caption": "原页图注：[NULL].mp4",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-12",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-12/level12-cc.gif",
+      "page": "https://backrooms-wiki.wikidot.com/level-12",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。原图为动画，此处展示静态首帧。"
+    }
+  ],
+  "13": [
+    {
+      "id": "level-13-1",
+      "file": "assets/gallery/level-13-1.webp",
+      "caption": "原页图注：A bland hallway of Level 13.",
+      "author": "machinecodeblue",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/12313953@N03/2180608704",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-13/13vertical.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-13",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-13-2",
+      "file": "assets/gallery/level-13-2.webp",
+      "caption": "原页图注：One of Level 13's uninhabited residences.",
+      "author": "phil_g",
+      "license": "CC BY-SA 2.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/?ref=openverse",
+      "source": "https://www.flickr.com/photos/68975104@N00/2838213753",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-13/13room.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-13",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-13-3",
+      "file": "assets/gallery/level-13-3.webp",
+      "caption": "原页图注：A bedroom utilised by a permanent resident of Level 13.",
+      "author": "MarkDoliner",
+      "license": "CC BY-SA 2.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/?ref=openverse",
+      "source": "https://www.flickr.com/photos/19714819@N00/310955233",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-13/13resident.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-13",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "14": [
+    {
+      "id": "level-14-1",
+      "file": "assets/gallery/level-14-1.webp",
+      "caption": "原页图注：Isn't it pretty? You almost feel like you can reach through the photo and touch it.",
+      "author": "CutTheBirch.",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://backrooms-wiki.wdfiles.com/local--files/level-14/paradise.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-14/paradise.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-14",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "15": [
+    {
+      "id": "level-15-1",
+      "file": "assets/gallery/level-15-1.webp",
+      "caption": "原页图注：The Futuristic Halls of Level 15.",
+      "author": "godwin d",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/7694684@N02/2345020491",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-15/Level15-1-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-15",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-15-2",
+      "file": "assets/gallery/level-15-2.webp",
+      "caption": "原页图注：An empty room in Level 15.",
+      "author": "Tobias van Schneider",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "source": "https://backrooms-wiki.wdfiles.com/local--files/level-15/Level15-2-cc.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-15/Level15-2-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-15",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "16": [
+    {
+      "id": "level-16-1",
+      "file": "assets/gallery/level-16-1.webp",
+      "caption": "原页图注：View of Level 16.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-16",
+      "imageUrl": "https://live.staticflickr.com/2901/13928497397_c295161d7d_b.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-16",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-16-2",
+      "file": "assets/gallery/level-16-2.webp",
+      "caption": "原页图注：Recovered Image Data of Level 16.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-16",
+      "imageUrl": "https://backrooms-sandbox.wikidot.com/local--files/drbobtail2/50746377738_03c0424636_c.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-16",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "17": [
+    {
+      "id": "level-17-1",
+      "file": "assets/gallery/level-17-1.webp",
+      "caption": "原页图注：Plane #17; Sector 4.",
+      "author": "Eric and Mary Ellen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://flic.kr/p/dALPj4",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-17/hall/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-17",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "18": [],
+  "19": [
+    {
+      "id": "level-19-1",
+      "file": "assets/gallery/level-19-1.webp",
+      "caption": "原页图注：First contact with Pending Approval 19.",
+      "author": "Ryan McFarland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/78552401@N00/3145968830",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-19/level19original.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-19",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-19-2",
+      "file": "assets/gallery/level-19-2.webp",
+      "caption": "原页图注：Took this one myself.",
+      "author": "mskogly",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/75761601@N00/2578086853",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-19/coolimage.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-19",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "20": [
+    {
+      "id": "level-20-1",
+      "file": "assets/gallery/level-20-1.webp",
+      "caption": "原页图注：A picture of the Waiting halls.",
+      "author": "Crabs the Tubular",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-20",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-20/FunZone0.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-20",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-20-2",
+      "file": "assets/gallery/level-20-2.webp",
+      "caption": "原页图注：An entrance to the Electric from the Waiting halls.",
+      "author": "Crabs the Tubular",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-20",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-20/FunZone1.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-20",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-20-3",
+      "file": "assets/gallery/level-20-3.webp",
+      "caption": "原页图注：A picture of the Electric.",
+      "author": "Crabs the Tubular",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-20",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-20/FunZone2.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-20",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "21": [
+    {
+      "id": "level-21-1",
+      "file": "assets/gallery/level-21-1.webp",
+      "caption": "原页图注：The middle of Level 21.",
+      "author": "Joi Ito",
+      "license": "CC-BY-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/35034362831@N01/11258823445",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-21/level-21-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-21",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "22": [
+    {
+      "id": "level-22-1",
+      "file": "assets/gallery/level-22-1.webp",
+      "caption": "原页图注：Level 22 upon its first discovery.",
+      "author": "Clemens v. Vogelsang",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/vauvau/3434343266/in/photostream/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-22/original22.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-22",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-22-2",
+      "file": "assets/gallery/level-22-2.webp",
+      "caption": "原页图注：A tent in Level 22 when it was a lived-in nation.",
+      "author": "Anthony Easton",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/82072056@N00/1299464120",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-22/tent22.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-22",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-22-3",
+      "file": "assets/gallery/level-22-3.webp",
+      "caption": "原页图注：Level 22 post abandonment.",
+      "author": "Michael Galpert",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/7774088@N08/4209891023",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-22/new22.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-22",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "23": [
+    {
+      "id": "level-23-1",
+      "file": "assets/gallery/level-23-1.webp",
+      "caption": "原页图注：Inside of a shelter in Base Seedling.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-23",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-23/2",
+      "page": "https://backrooms-wiki.wikidot.com/level-23",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-23-2",
+      "file": "assets/gallery/level-23-2.webp",
+      "caption": "原页图注：A picture of one of the glow rooms in Level 23.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-23",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-23/3",
+      "page": "https://backrooms-wiki.wikidot.com/level-23",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-23-3",
+      "file": "assets/gallery/level-23-3.webp",
+      "caption": "原页图注：Surface of a very lush glow room.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-23",
+      "imageUrl": "https://backrooms-wiki.wikidot.com/local--files/level-23/5",
+      "page": "https://backrooms-wiki.wikidot.com/level-23",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "24": [
+    {
+      "id": "level-24-1",
+      "file": "assets/gallery/level-24-1.webp",
+      "caption": "原页图注：Level 24; Moon, Mare Frigoris.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-24",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-24/moon1/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-24",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-24-2",
+      "file": "assets/gallery/level-24-2.webp",
+      "caption": "原页图注：Picture of Beauford shortly before a sandstorm.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-24",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-24/moon3/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-24",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-24-3",
+      "file": "assets/gallery/level-24-3.webp",
+      "caption": "原页图注：The Bluehole's miner entrance.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-24",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-24/moon4/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-24",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "25": [
+    {
+      "id": "level-25-1",
+      "file": "assets/gallery/level-25-1.webp",
+      "caption": "原页图注：One of the broken, dilapidated arcade cabinets within Level 25.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-25",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-25/level25finalnew.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-25",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "26": [
+    {
+      "id": "level-26-1",
+      "file": "assets/gallery/level-26-1.webp",
+      "caption": "原页图注：Only known photo of the Adventure in green fog before it disappears. M.E.G. Archives",
+      "author": "MartinFuchs",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://pixabay.com/photos/icebergs-antarctic-southern-ocean-337607/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-26/Adventure.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-26",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-26-2",
+      "file": "assets/gallery/level-26-2.webp",
+      "caption": "原页图注：Birthday Party Room This photo of a party room found on \"SS Fun =)\" was taken from Partygoer website. M.E.G. Archives",
+      "author": "Leigh Caldwell",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/themeparkmom/4546448028/in/photostream/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-26/BirthdayPartyRoom.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-26",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "27": [
+    {
+      "id": "level-27-1",
+      "file": "assets/gallery/level-27-1.webp",
+      "caption": "原页图注：Interior hot spring of Level 27.",
+      "author": "Jacob Norlund",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/50711561@N00/14440932785",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-27/level27.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-27",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "28": [
+    {
+      "id": "level-28-1",
+      "file": "assets/gallery/level-28-1.webp",
+      "caption": "原页图注：Stormstone Keep, the only remaining building on Level 28.",
+      "author": "Pexels（原页署名）",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://pixabay.com/photos/castle-travel-architecture-outdoors-1835260/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-28/stormstone-keep.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-28",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-28-2",
+      "file": "assets/gallery/level-28-2.webp",
+      "caption": "原页图注：A distant Abyss Pool advancing from the mountain.",
+      "author": "Safa Daneshvar；原页注明已调色",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:020401-Tar-IMG_8048-2.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-28/28-tar.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-28",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-28-3",
+      "file": "assets/gallery/level-28-3.webp",
+      "caption": "原页图注：A picture of ST-3 before it undergoes reconstruction.",
+      "author": "Ian Taylor；原页注明已调色",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ardgroom_stone_circle_-_geograph.org.uk_-_2573835.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-28/28-graves.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-28",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "29": [
+    {
+      "id": "level-29-1",
+      "file": "assets/gallery/level-29-1.webp",
+      "caption": "原页图注：The tall mountains that protect those residing in Level 29.",
+      "author": "eberhard grossgasteiger",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "source": "https://www.pexels.com/@eberhardgross?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-29/mountain/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-29",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-29-2",
+      "file": "assets/gallery/level-29-2.webp",
+      "caption": "原页图注：The shores of Level 29 which define the limits between our lands and the beyond…",
+      "author": "Joshua Brits",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "source": "https://www.pexels.com/@shepherdandwonder?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-29/level29/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-29",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-29-3",
+      "file": "assets/gallery/level-29-3.webp",
+      "caption": "原页图注：One of the many small settlements present in Level 29, surrounded by a large forest and tall mountains.",
+      "author": "Valeriia Miller；由 MyrandFox 编辑",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "source": "https://www.pexels.com/@valeriiamiller?utm_content=attributionCopyText&utm_medium=referral&utm_source=pexels",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-29/level29-2/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-29",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "30": [
+    {
+      "id": "level-30-1",
+      "file": "assets/gallery/level-30-1.webp",
+      "caption": "原页图注：Level 30's skybox.",
+      "author": "Cbuske46",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue-skies-cumulus-clouds.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-30/Level30/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-30",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-30-2",
+      "file": "assets/gallery/level-30-2.webp",
+      "caption": "原页图注：It's so dark.",
+      "author": "原页未明确单图作者",
+      "license": "原页未明确，需向权利人确认",
+      "licenseUrl": "",
+      "source": "https://backrooms-wiki.wikidot.com/level-30",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-30/30_grass_rep.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-30",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-30-3",
+      "file": "assets/gallery/level-30-3.webp",
+      "caption": "Level 30 原页配图",
+      "author": "i like computer",
+      "license": "CC By-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-30",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-30/Level-30-3.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-30",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "31": [
+    {
+      "id": "level-31-1",
+      "file": "assets/gallery/level-31-1.webp",
+      "caption": "原页图注：A rink inside of Level 31 connected to the Cinema.",
+      "author": "((brian))；原页注明由 CutTheBirch 编辑",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/brian-m/388191898/in/photostream/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-31/level31.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-31",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-31-2",
+      "file": "assets/gallery/level-31-2.webp",
+      "caption": "原页图注：A portion of the arcade inside of Level 31.",
+      "author": "Rennett Stowe",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/10393601@N08/2672711546",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-31/Arcade-level31.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-31",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-31-3",
+      "file": "assets/gallery/level-31-3.webp",
+      "caption": "原页图注：An old game cabinet inside of Level 31.",
+      "author": "Steven Miller",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/12508217@N08/8398411519",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-31/Old-Arcade-level31.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-31",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "32": [
+    {
+      "id": "level-32-1",
+      "file": "assets/gallery/level-32-1.webp",
+      "caption": "原页图注：The forest in Level 32.",
+      "author": "Liz Nealon",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/9593879@N08/4322735666",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-32/skeleton-forest.jpeg/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-32",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "33": [
+    {
+      "id": "level-33-1",
+      "file": "assets/gallery/level-33-1.webp",
+      "caption": "原页图注：Level 33 Early State.",
+      "author": "Monika",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/17989497@N00/10357087914/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-33/level33good.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-33",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-33-2",
+      "file": "assets/gallery/level-33-2.webp",
+      "caption": "原页图注：Level 33 in Corrosion State.",
+      "author": "John Melic",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.flickr.com/photos/johnmelic/30137388502",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-33/level33bad.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-33",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "34": [
+    {
+      "id": "level-34-1",
+      "file": "assets/gallery/level-34-1.webp",
+      "caption": "原页图注：A photo of the tunnels of Level 34.",
+      "author": "Dominic Alves",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/64097751@N00/4001133905/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-34/level34.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-34",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "35": [
+    {
+      "id": "level-35-1",
+      "file": "assets/gallery/level-35-1.webp",
+      "caption": "原页图注：Picture of Level 35 upon entrance, as taken by u/cult7choir .",
+      "author": "@sansyss（Discord，原页署名）",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-35",
+      "imageUrl": "https://liminaldoctor.wdfiles.com/local--files/gallery/Garage1",
+      "page": "https://backrooms-wiki.wikidot.com/level-35",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "36": [
+    {
+      "id": "level-36-1",
+      "file": "assets/gallery/level-36-1.webp",
+      "caption": "原页图注：The Lost And Found Office is mostly empty, save for the occasional discarded or forgotten luggage.",
+      "author": "Joergelman",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://pixabay.com/photos/airport-zurich-arrival-luggage-band-335556/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-36/luggage/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-36",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-36-2",
+      "file": "assets/gallery/level-36-2.webp",
+      "caption": "原页图注：The check-in desks go on endlessly.",
+      "author": "Simon_sees",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/39551170@N02/52057035044/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-36/checkin/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-36",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-36-3",
+      "file": "assets/gallery/level-36-3.webp",
+      "caption": "原页图注：If the signs are ever void or malfunctioning, go back.",
+      "author": "willzor123",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://discord.com/channels/695664941247627274/714030848525205555/947562687062228992",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--resized-images/level-36/hall/medium.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-36",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "37": [
+    {
+      "id": "level-37-1",
+      "file": "assets/gallery/level-37-1.webp",
+      "caption": "原页图注：An image of Level 37.",
+      "author": "u/AnarkyMusic / anarky.3d",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://www.instagram.com/anarky.3d/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-37",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-37-2",
+      "file": "assets/gallery/level-37-2.webp",
+      "caption": "原页图注：Another image of Level 37.",
+      "author": "u/AnarkyMusic",
+      "license": "CC-BY-SA 4.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://www.instagram.com/anarky.3d/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-37",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-37-3",
+      "file": "assets/gallery/level-37-3.webp",
+      "caption": "原页图注：Water rippling through the halls.",
+      "author": "u/AnarkyMusic",
+      "license": "CC-BY-SA 4.0.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://www.instagram.com/anarky.3d/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-37",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "38": [
+    {
+      "id": "level-38-1",
+      "file": "assets/gallery/level-38-1.webp",
+      "caption": "原页图注：An area of Level 38 showing qualities from Level 4, Level 5, Level 6 and Level 9.",
+      "author": "LorenzWorkz",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/84810436@N06/7764842064",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-38/level38.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-38",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-38-2",
+      "file": "assets/gallery/level-38-2.webp",
+      "caption": "原页图注：The outcome of most photos inside Level 38.",
+      "author": "RoseMonsignor",
+      "license": "CC BY SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/level-38",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-38/glitch.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-38",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "39": [
+    {
+      "id": "level-39-1",
+      "file": "assets/gallery/level-39-1.webp",
+      "caption": "原页图注：The main area of Level 39.",
+      "author": "! / dino olivieri / www.onyrix.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/88562734@N00/339759320",
+      "imageUrl": "https://live.staticflickr.com/159/339759320_6319a0eba7_b.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-39",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-39-2",
+      "file": "assets/gallery/level-39-2.webp",
+      "caption": "原页图注：The Borders of Level 39.",
+      "author": "why 137",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/78752351@N03/8549505440",
+      "imageUrl": "https://live.staticflickr.com/8531/8549505440_dc7efb58e4_b.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-39",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "40": [
+    {
+      "id": "level-40-1",
+      "file": "assets/gallery/level-40-1.webp",
+      "caption": "原页图注：Only known photo of Level 40.",
+      "author": "Steven Miller",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/aloha75/4906597504",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-40/level-40-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-40",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "41": [
+    {
+      "id": "level-41-1",
+      "file": "assets/gallery/level-41-1.webp",
+      "caption": "原页图注：A dead-end platform that follows directly to Level 41's boiling tar pits.",
+      "author": "Chase Lindberg Photography",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/48355364@N08/5784638074",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-41/215plank.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-41",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-41-2",
+      "file": "assets/gallery/level-41-2.webp",
+      "caption": "原页图注：A concrete pier that progressively sunk into the tar, pictured here in an almost completely submerged state.",
+      "author": "Chase Lindberg Photography",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/48355364@N08/5784638074",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-41/215sunken.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-41",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-41-3",
+      "file": "assets/gallery/level-41-3.webp",
+      "caption": "原页图注：An array of burned supports partially sunken into the tar, along with telegraph poles and an isolated boardwalk platform.",
+      "author": "Chase Lindberg Photography",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/48355364@N08/5784638074",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-41/215wide.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-41",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "42": [
+    {
+      "id": "level-42-1",
+      "file": "assets/gallery/level-42-1.webp",
+      "caption": "Level 42 原页配图",
+      "author": "Camille Kimberly（基图）；exotichive、InspectingCritters（原页所述编辑者）",
+      "license": "基图 CC0 1.0；编辑后图片许可未单独明确",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Foggy_Pier_(Unsplash).jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-42/Pier%20%28Exo%29.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-42",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-42-2",
+      "file": "assets/gallery/level-42-2.webp",
+      "caption": "Level 42 原页配图",
+      "author": "Camille Kimberly（基图）；exotichive、InspectingCritters（原页所述编辑者）",
+      "license": "基图 CC0 1.0；编辑后图片许可未单独明确",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Foggy_Pier_(Unsplash).jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-42/Pier2.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-42",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-42-3",
+      "file": "assets/gallery/level-42-3.webp",
+      "caption": "Level 42 原页配图",
+      "author": "Camille Kimberly（基图）；exotichive、InspectingCritters（原页所述编辑者）",
+      "license": "基图 CC0 1.0；编辑后图片许可未单独明确",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Foggy_Pier_(Unsplash).jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-42/Pier3.png",
+      "page": "https://backrooms-wiki.wikidot.com/level-42",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "43": [
+    {
+      "id": "level-43-1",
+      "file": "assets/gallery/level-43-1.webp",
+      "caption": "原页图注：One of the many rooms inside the main building of Level 43.",
+      "author": "Chris Eason",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/mister-e/196529830/in/dateposted/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-43/level-43-cc.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-43",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "44": [
+    {
+      "id": "level-44-1",
+      "file": "assets/gallery/level-44-1.webp",
+      "caption": "原页图注：Image of an empty room.",
+      "author": "⊙ ☂︎♙₪୬〰⋀ℵ⊃△ ⊙（原页署名）",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/chrstphre/2321734355/",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-44/Level44",
+      "page": "https://backrooms-wiki.wikidot.com/level-44",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "45": [
+    {
+      "id": "level-45-1",
+      "file": "assets/gallery/level-45-1.webp",
+      "caption": "原页图注：Picture of the abyss taken from a BRC cubicle .",
+      "author": "Pokkin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://backrooms-wiki.wikidot.com/local--files/level-45/FC_render2.jpg",
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-45/FC_render2.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-45",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "46": [
+    {
+      "id": "level-46-1",
+      "file": "assets/gallery/level-46-1.webp",
+      "caption": "原页图注：One of Level 46's ruins.",
+      "author": "Mehdi Bouchtout",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruins_in_Algerian_Desert.jpg",
+      "imageUrl": "https://i.imgur.com/Hhb9zKT.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-46",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "47": [
+    {
+      "id": "level-47-1",
+      "file": "assets/gallery/level-47-1.webp",
+      "caption": "原页图注：Level 47",
+      "author": "Stathis Floros",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Στενη_Διρφης_χειμωνας.jpg",
+      "imageUrl": "https://backrooms-sandbox.wikidot.com/local--files/drchandra-s-sandbox/Adderwood.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-47",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "48": [
+    {
+      "id": "level-48-1",
+      "file": "assets/gallery/level-48-1.webp",
+      "caption": "原页图注：A picture of the beach on Level 48.",
+      "author": "Gary J. Wood",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://www.flickr.com/photos/37663331@N00/12160614435",
+      "imageUrl": "https://live.staticflickr.com/5503/12160614435_4a223e48a8_b.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-48",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-48-2",
+      "file": "assets/gallery/level-48-2.webp",
+      "caption": "原页图注：A picture of the tropical forest on Level 48.",
+      "author": "Artem Beliaikin",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.flickr.com/photos/157635012@N07/43539009010",
+      "imageUrl": "https://live.staticflickr.com/1909/43539009010_76a116c173_b.jpg",
+      "page": "https://backrooms-wiki.wikidot.com/level-48",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ],
+  "49": [
+    {
+      "id": "level-49-1",
+      "file": "assets/gallery/level-49-1.webp",
+      "caption": "原页图注：An image capturing one of the sections of the trench.",
+      "author": "Kuratle",
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:WWI_Trench_ending_in_Switerland_-_CH-BAR_-_3238320.jpg",
+      "imageUrl": "https://backrooms-sandbox-2.wdfiles.com/local--files/exotichive/trenchwithlogs",
+      "page": "https://backrooms-wiki.wikidot.com/level-49",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-49-2",
+      "file": "assets/gallery/level-49-2.webp",
+      "caption": "原页图注：An image capturing the interior of an empty gun emplacement.",
+      "author": "IntrepidExplorer82",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Machine_Gun_Emplacement,_interior_(eDOB_Reference_e11578)_-_49367927611.jpg",
+      "imageUrl": "https://backrooms-sandbox-2.wdfiles.com/local--files/exotichive/gunemplacement",
+      "page": "https://backrooms-wiki.wikidot.com/level-49",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    },
+    {
+      "id": "level-49-3",
+      "file": "assets/gallery/level-49-3.webp",
+      "caption": "原页图注：An image capturing the interior of a bunker, this one in particular is small but furnished and largely intact.",
+      "author": "Ernest Brooks",
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:German_bunker_with_bed_Somme_1916_IWM_Q_1384.jpg",
+      "imageUrl": "https://backrooms-sandbox-2.wdfiles.com/local--files/exotichive/bunk",
+      "page": "https://backrooms-wiki.wikidot.com/level-49",
+      "kind": "original",
+      "note": "原页配图，已等比缩小并转换为 WebP；网页卡片可能裁切。配图用于虚构层级的叙述，实拍图片不证明现实地点存在异常。"
+    }
+  ]
+}
