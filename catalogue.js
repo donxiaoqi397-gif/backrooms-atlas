@@ -45,7 +45,10 @@ function saveRoute() {
 
 function renderPagination(pages, route) {
   const nav = $('#pagination');
+  const shortcuts = $('#pageShortcuts');
   nav.replaceChildren();
+  shortcuts.replaceChildren();
+  shortcuts.hidden = pages < 2;
   nav.hidden = pages < 2;
   if (nav.hidden) return;
   function addLink(target, label, direction) {
@@ -74,6 +77,13 @@ function renderPagination(pages, route) {
     previous = n;
   }
   if (page < pages) addLink(page + 1,'下一页','next');
+  const counter = document.createElement('span');
+  counter.textContent = page + ' / ' + pages;
+  const prev = nav.querySelector('[rel=prev]');
+  const next = nav.querySelector('[rel=next]');
+  if (prev) shortcuts.append(prev.cloneNode(true));
+  shortcuts.append(counter);
+  if (next) shortcuts.append(next.cloneNode(true));
 }
 let searchState = DATA.fullTextFile ? 'idle' : 'ready';
 function loadFullText() {

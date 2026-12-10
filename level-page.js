@@ -7,7 +7,50 @@ document.addEventListener('click',event=>{const link=event.target.closest('[data
 $('#imagePrevious').onclick=()=>showImage(currentImage-1);$('#imageNext').onclick=()=>showImage(currentImage+1);$('#imageClose').onclick=()=>viewer.close();
 viewer.addEventListener('close',()=>{if(previousFocus?.isConnected)previousFocus.focus({preventScroll:true})});viewer.addEventListener('click',event=>{if(event.target===viewer){const box=viewer.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)viewer.close()}});
 document.addEventListener('keydown',event=>{if(viewer.open&&event.key==='ArrowRight'){event.preventDefault();showImage(currentImage+1)}else if(viewer.open&&event.key==='ArrowLeft'){event.preventDefault();showImage(currentImage-1)}});
-if('IntersectionObserver' in globalThis){const observer=new IntersectionObserver(entries=>{const target=entries.find(entry=>entry.isIntersecting);if(target)$$('.article-aside nav a').forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+target.target.id))},{rootMargin:'-10% 0px -60% 0px'});$$('.article-content>section').forEach(section=>observer.observe(section))}
+const chapterMenu = $('.compact-chapters');
+const sectionLinks = $$('.article-aside nav a, .compact-chapters nav a');
+const sections = $$('.article-content > section');
+let activeSection;
+let scrollPending = false;
+function updateChapter() {
+  scrollPending = false;
+  const readingLine = chapterMenu.offsetHeight && !chapterMenu.open ? chapterMenu.offsetHeight + 28 : 70;
+  let current = sections[0];
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top > readingLine) break;
+    current = section;
+  }
+  if (current === activeSection) return;
+  activeSection = current;
+  for (const link of sectionLinks) {
+    if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+}
+function scheduleChapterUpdate() {
+  if (scrollPending) return;
+  scrollPending = true;
+  requestAnimationFrame(updateChapter);
+}
+window.addEventListener('scroll', scheduleChapterUpdate, {passive: true});
+window.addEventListener('resize', scheduleChapterUpdate);
+if ('ResizeObserver' in window) new ResizeObserver(scheduleChapterUpdate).observe($('.article-content'));
+updateChapter();
+chapterMenu.addEventListener('click', event => {
+  const link = event.target.closest('a');
+  if (!link) return;
+  chapterMenu.open = false;
+  const section = document.getElementById(link.hash.slice(1));
+  section.tabIndex = -1;
+  section.focus({preventScroll: true});
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && chapterMenu.open && !viewer.open) {
+    event.preventDefault();
+    chapterMenu.open = false;
+    chapterMenu.querySelector('summary').focus({preventScroll: true});
+  }
+});
 
 if (window.parent !== window && new URLSearchParams(location.search).get('reader') === '1') {
   document.body.classList.add('embedded');
@@ -30,7 +73,7 @@ if (window.parent !== window && new URLSearchParams(location.search).get('reader
     }
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !viewer.open) window.parent.postMessage({atlas: 'close'}, '*');
+    if (event.key === 'Escape' && !event.defaultPrevented && !viewer.open) window.parent.postMessage({atlas: 'close'}, '*');
   });
 }
 document.querySelector('a[href="#imageCredits"]')?.addEventListener('click', () => {
