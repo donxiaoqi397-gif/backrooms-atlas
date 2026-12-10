@@ -18,15 +18,7 @@
 <details class="filters"><summary><span id="filterLabel">筛选与排序</span></summary>
 <div id="categories" class="category-tabs" role="group" aria-label="空间分类">{{CATEGORIES}}</div>
 <div class="select-pair"><label><span class="sr-only">编号范围或条目类型</span><select id="range"><option value="all">全部编号</option><option value="0:9">0–9</option><option value="10:29">10–29</option><option value="30:49">30–49</option><option value="50:79">50–79</option><option value="80:99">80–99</option><option value="100:999">100–999</option><option value="100:199">100–199</option><option value="200:299">200–299</option><option value="300:399">300–399</option><option value="400:499">400–499</option><option value="500:599">500–599</option><option value="600:699">600–699</option><option value="700:799">700–799</option><option value="800:899">800–899</option><option value="900:999">900–999</option><option value="main">全部主编号</option><option value="community">其他社区补录</option><option value="historical">补录中的历史版本</option><option value="sublevel">子层级</option><option value="room">地点与附属条目</option><option value="unnumbered">无编号层级</option></select></label><label><span class="sr-only">来源社区</span><select id="community"><option value="all">全部来源</option>{{SOURCES}}</select></label><label><span class="sr-only">排序方式</span><select id="sort"><option value="asc">编号升序</option><option value="desc">编号降序</option></select></label></div></details></div>
-<div class="result-bar" id="resetRow" hidden><button id="reset" class="text-button">重置筛选</button></div><div id="searchStatus" role="status" hidden><span></span> <button class="text-button" type="button" hidden>重试搜索</button></div><div id="levelCards" class="level-grid">{{CARDS}}</div><div id="empty" class="empty-state" hidden><h3>没有匹配的层级</h3><p>缩短关键词，或换一个分类。</p><button id="emptyReset" class="button light">查看全部</button></div><div class="load-row"><button id="loadMore" class="button light">显示更多层级</button><span id="visibleCount">已显示 12 / {{COUNT}}</span></div><nav class="theme-routes" aria-labelledby="themeRoutesTitle">
-  <span id="themeRoutesTitle">按主题阅读</span>
-  <div class="theme-buttons">
-    <a href="index.html?cat=water#levels">池房与水域<i aria-hidden="true"></i></a>
-    <a href="index.html?q=梦核#levels">梦境与记忆<i aria-hidden="true"></i></a>
-    <a href="index.html?cat=surreal#levels">超现实空间<i aria-hidden="true"></i></a>
-    <a href="index.html?range=community#levels">其他社区作品<i aria-hidden="true"></i></a>
-  </div>
-</nav></section>
+<div class="result-bar" id="resetRow" hidden><button id="reset" class="text-button">重置筛选</button></div><div id="searchStatus" role="status" hidden><span></span> <button class="text-button" type="button" hidden>重试搜索</button></div><div id="levelCards" class="level-grid">{{CARDS}}</div><div id="empty" class="empty-state" hidden><h3>没有匹配的层级</h3><p>缩短关键词，或换一个分类。</p><button id="emptyReset" class="button light">查看全部</button></div><nav id="pagination" class="directory-pages" aria-label="目录分页" hidden></nav></section>
 
 <section class="about-block section" id="about"><h2>关于图鉴</h2><div><p>{{COVERAGE}} 不同社区有时会为同一个编号写出不同的故事，详情页标明了选用的版本。</p><small>资料核对　{{DATE}}</small></div></section>
 </main><footer class="site-footer"><span>The Backrooms <i>Atlas</i></span><a href="#mainTitle">回到顶部 ↑</a></footer>

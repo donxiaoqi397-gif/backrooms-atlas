@@ -74,7 +74,7 @@ body { background: linear-gradient(112deg,#222a25 0,transparent 40%) 0 0 / 100% 
 .card-kind { grid-area: 1/2; font: 12px/1.5 var(--sans); color: var(--quiet); }
 .public-card h3 { grid-column: 1/-1; font: 570 clamp(21px,1.85vw,28px)/1.45 var(--sans); letter-spacing: -.015em; }
 .spread-name p { font: var(--caption-size)/1.6 var(--mono); }
-.theme-routes a:hover,.site-header a:hover,.article-aside nav a:hover,.article-aside nav a.active { color: var(--signal); }
+.site-header a:hover,.article-aside nav a:hover,.article-aside nav a.active { color: var(--signal); }
 .about-block,.site-footer,.level-scene,.adjacent-levels { border-color: var(--hairline); }
 .site-footer { font: 12px/1.6 var(--mono); color: var(--quiet); }
 .reader-bar { background: #242e28; color: var(--ink); border-bottom: 1px solid var(--hairline); }
@@ -245,3 +245,10 @@ body { background: linear-gradient(112deg,#222a25 0,transparent 40%) 0 0 / 100% 
   .reader-bar { gap: 5px; }
   .site-header nav { gap: 8px; }
 }
+
+.directory-pages { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px; margin-top: 32px; }
+.directory-pages[hidden] { display: none; }
+.directory-pages a { display: grid; place-items: center; min-width: 34px; min-height: 38px; padding: 4px 8px; border: 1px solid transparent; border-radius: 4px; color: var(--quiet); font: 500 14px/1.25 var(--sans); text-decoration: none; font-variant-numeric: tabular-nums; }
+.directory-pages a:hover,.directory-pages a:focus-visible { background: var(--surface); color: var(--ink); }
+.directory-pages a[aria-current] { color: var(--signal); border-color: var(--hairline); background: var(--surface); }
+.directory-pages span { color: var(--quiet); }

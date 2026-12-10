@@ -4,7 +4,9 @@ const escapeText=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<
 const DATA=globalThis.ATLAS_DATA,LEVELS=DATA.levels,CATEGORIES=DATA.categories;
 const params=new URLSearchParams(location.search);
 let category=Object.hasOwn(CATEGORIES,params.get('cat'))?params.get('cat'):'all';
-let shown=Math.max(12,Math.min(LEVELS.length,Number(params.get('shown'))||12));
+const pageSize = 24;
+const legacyPage = Math.ceil(Number(params.get('shown')) / pageSize);
+let page = Number(params.get('page')) || legacyPage || 1;
 $('#search').value=(params.get('q')||'').slice(0,200);
 $('#range').value=[...document.querySelectorAll('#range option')].some(option=>option.getAttribute('value')===params.get('range'))?params.get('range'):'all';
 const sources = new Set(LEVELS.map(level => level.community || '英文 Wikidot'));
@@ -21,7 +23,58 @@ function card(level) {
     <h3><a href="${href}">${name}</a></h3>${level.community ? `<small class="card-kind">${escapeText(level.community)}</small>` : ''}</div>
   </article>`;
 }
-function saveRoute(){const p=new URLSearchParams();const lang=new URLSearchParams(location.search).get('lang');if(lang)p.set('lang',lang);if(category!=='all')p.set('cat',category);if($('#search').value.trim())p.set('q',$('#search').value.trim());if($('#range').value!=='all')p.set('range',$('#range').value);if($('#community').value!=='all')p.set('source',$('#community').value);if($('#sort').value!=='asc')p.set('sort',$('#sort').value);if(shown>12)p.set('shown',String(shown));const query=p.toString()?'?'+p.toString():'';try{history.replaceState(null,'',location.pathname+query+location.hash);sessionStorage.setItem('backrooms-public-catalogue',query)}catch{}}
+function saveRoute() {
+  const p = new URLSearchParams();
+  const lang = new URLSearchParams(location.search).get('lang');
+  if (lang) p.set('lang',lang);
+  if (category !== 'all') p.set('cat',category);
+  const query = $('#search').value.trim();
+  if (query) p.set('q',query);
+  for (const [id, fallback] of [['range','all'], ['community','all'], ['sort','asc']]) {
+    const value = $('#'+id).value;
+    if (value !== fallback) p.set(id === 'community' ? 'source' : id,value);
+  }
+  if (page > 1) p.set('page',String(page));
+  const search = p.size ? '?' + p.toString() : '';
+  try {
+    history.replaceState(null,'',location.pathname+search+location.hash);
+    sessionStorage.setItem('backrooms-public-catalogue',search);
+  } catch {}
+  return p;
+}
+
+function renderPagination(pages, route) {
+  const nav = $('#pagination');
+  nav.replaceChildren();
+  nav.hidden = pages < 2;
+  if (nav.hidden) return;
+  function addLink(target, label, direction) {
+    const link = document.createElement('a');
+    const query = new URLSearchParams(route);
+    if (target === 1) query.delete('page');
+    else query.set('page', String(target));
+    link.href = 'index.html' + (query.size ? '?' + query : '') + '#levels';
+    link.textContent = label;
+    if (direction) link.rel = direction;
+    if (target === page) link.setAttribute('aria-current','page');
+    nav.append(link);
+  }
+  if (page > 1) addLink(page - 1,'上一页','prev');
+  const start = Math.max(1, Math.min(page - 1, pages - 3));
+  let previous = 0;
+  for (let n = 1; n <= pages; n++) {
+    if (n !== 1 && n !== pages && (n < start || n > start + 3)) continue;
+    if (n > previous + 1) {
+      const gap = document.createElement('span');
+      gap.textContent = '…';
+      gap.setAttribute('aria-hidden','true');
+      nav.append(gap);
+    }
+    addLink(n,String(n));
+    previous = n;
+  }
+  if (page < pages) addLink(page + 1,'下一页','next');
+}
 let searchState = DATA.fullTextFile ? 'idle' : 'ready';
 function loadFullText() {
   searchState = 'loading';
@@ -52,21 +105,20 @@ function render(){
   $('#searchStatus span').textContent = failed ? '检索文件未能载入。' : needsText ? '正在载入全文检索…' : '';
   $('#searchStatus button').hidden = !failed;
   const matches = needsText ? [] : AtlasModel.filterLevels(LEVELS,{query,category,range:$('#range').value,community:$('#community').value,sort:$('#sort').value},CATEGORIES,DATA.images);
-  $('#levelCards').innerHTML = matches.slice(0,shown).map(card).join('');
+  const result = AtlasModel.paginate(matches, page, pageSize);
+  if (!needsText) page = result.page;
+  $('#levelCards').innerHTML = result.items.map(card).join('');
   $('#resultCount').textContent = needsText ? '' : `${matches.length} 个层级${category!=='all'?' · '+CATEGORIES[category].name:''}`;
-  $('#visibleCount').textContent = `已显示 ${Math.min(shown,matches.length)} / ${matches.length}`;
   $('#empty').hidden = !!needsText || matches.length>0;
-  $('.load-row').hidden = matches.length===0;
-  $('#loadMore').hidden = shown>=matches.length;
   $$('[data-category]').forEach(button=>{const active=button.dataset.category===category;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active))});
   const options = [category !== 'all', $('#range').value !== 'all', $('#community').value !== 'all', $('#sort').value !== 'asc'].filter(Boolean).length;
   $('#filterLabel').textContent = options ? '筛选与排序 · ' + options : '筛选与排序';
   $('#resetRow').hidden = !options && !$('#search').value.trim();
-  saveRoute();
+  renderPagination(needsText ? 0 : result.pages, saveRoute());
 }
-function reset(){category='all';shown=12;$('#search').value='';$('#range').value='all';$('#community').value='all';$('#sort').value='asc';render()}
+function reset(){category='all';page=1;$('#search').value='';$('#range').value='all';$('#community').value='all';$('#sort').value='asc';render()}
 $('#searchStatus button').onclick=()=>{searchState='idle';render()};
-$('#search').addEventListener('input',()=>{shown=12;render()});['#range','#community','#sort'].forEach(selector=>$(selector).addEventListener('change',()=>{shown=12;render()}));$('#reset').onclick=reset;$('#emptyReset').onclick=reset;$('#loadMore').onclick=()=>{shown+=12;render()};
-$('#categories').addEventListener('click',event=>{const button=event.target.closest('[data-category]');if(button){category=button.dataset.category;shown=12;render()}});
+$('#search').addEventListener('input',()=>{page=1;render()});['#range','#community','#sort'].forEach(selector=>$(selector).addEventListener('change',()=>{page=1;render()}));$('#reset').onclick=reset;$('#emptyReset').onclick=reset;
+$('#categories').addEventListener('click',event=>{const button=event.target.closest('[data-category]');if(button){category=button.dataset.category;page=1;render()}});
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){event.preventDefault();$('#search').focus();$('#levels').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}});
 render();

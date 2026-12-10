@@ -127,7 +127,7 @@ def build_site(data):
  levels=data['levels'];categories=data['categories'];count=len(levels);day=data['meta']['checkedAt']
  category_html=f'<button class="active" data-category="all" aria-pressed="true">全部<small>{count}</small></button>'
  category_html+=''.join(f'<button data-category="{key}" aria-pressed="false">{e(value["name"])}<small>{sum(level["category"]==key for level in levels)}</small></button>' for key,value in categories.items())
- catalogue=render((ROOT/'templates/catalogue.html').read_text(),{'COUNT':count,'SOURCES':''.join(f'<option value="{e(v)}">{e(v)}</option>' for v in dict.fromkeys(l.get('community','英文 Wikidot') for l in levels)),'COVERAGE':e(data['meta']['coverageSummary']),'DATE':day,'CATEGORIES':category_html,'CARDS':''.join(card(level,data) for level in levels[:12])})
+ catalogue=render((ROOT/'templates/catalogue.html').read_text(),{'COUNT':count,'SOURCES':''.join(f'<option value="{e(v)}">{e(v)}</option>' for v in dict.fromkeys(l.get('community','英文 Wikidot') for l in levels)),'COVERAGE':e(data['meta']['coverageSummary']),'DATE':day,'CATEGORIES':category_html,'CARDS':''.join(card(level,data) for level in levels[:24])})
  (ROOT/'index.html').write_text(catalogue)
  (ROOT/'后室层级图鉴.html').write_text(catalogue)
  (ROOT/'现实之外-后室逐层图鉴.html').write_text(catalogue)

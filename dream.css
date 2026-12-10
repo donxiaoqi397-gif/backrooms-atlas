@@ -157,29 +157,3 @@ summary { cursor: pointer; }
   position: absolute; bottom: 0; right: 0; color: white; background: #14251ef2;
   font: 9px var(--mono); padding: 2px;
 }
-.theme-routes { border-top: 1px solid var(--hairline); padding-top: 22px; margin-top: 37px; }
-.theme-routes > span { display: block; margin-bottom: 12px; font-size: 13px; color: var(--quiet); }
-.theme-buttons {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  max-width: 720px;
-}
-.theme-buttons a {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  min-height: 46px; padding: 10px 14px; border: 1px solid var(--hairline); border-radius: 5px;
-  background: var(--surface); font: 500 14px/1.45 var(--sans); color: var(--ink); text-decoration: none;
-}
-.theme-buttons i {
-  flex: none; width: 7px; height: 7px; margin-right: 2px;
-  border: solid var(--quiet); border-width: 1.5px 1.5px 0 0; transform: rotate(45deg);
-}
-.theme-buttons a:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
-@media (hover: hover) {
-  .theme-buttons a:hover { border-color: var(--signal); background: var(--pale); }
-}
-.theme-buttons a:active { background: var(--pale); }
-@media (max-width: 700px) {
-  .theme-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .theme-buttons a { padding-inline: 12px; }
-}
